@@ -149,97 +149,6 @@ HTML;
 
                         <article class="yafuso_vendor_room_029">
                             <div class="yafuso_vendor_room_head_029">
-                                <span>丸真本社ビル 8号</span>
-                                <h3>8号室｜12.96㎡（3.92坪）</h3>
-                                <p>コンパクトながら使いやすい間取り。一人でも切り盛りしやすいサイズ感で、<br class="pconly">こだわりの一品料理や専門店スタイルの出店にも向いています。</p>
-                            </div>
-                            <div class="yafuso_vendor_room_body_029">
-                                <div class="yafuso_vendor_room_gallery_029">
-                                    <div class="gallery_thumbnail yafuso_vendor_gallery_029" data-gallery-id="vendors_room_8_gallery">
-                                        <div class="main-gallery">
-                                            <div class="main-slide cover">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_1.webp" alt="丸真本社ビル8号の外観" class="active">
-                                                <div class="overflow">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_2.webp" alt="丸真本社ビル8号の外観写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_3.webp" alt="丸真本社ビル8号の入口写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_4.webp" alt="丸真本社ビル8号の屋台区画">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_5.webp" alt="丸真本社ビル8号の客席">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_6.webp" alt="丸真本社ビル8号の厨房設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_7.webp" alt="丸真本社ビル8号のシンク設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_8.webp" alt="丸真本社ビル8号のカウンター">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_9.webp" alt="丸真本社ビル8号の照明設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_10.webp" alt="丸真本社ビル8号の店舗内写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_11.webp" alt="丸真本社ビル8号の共用部">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_12.webp" alt="丸真本社ビル8号の区画写真">
-                                                </div>
-                                                <div class="gallery-nav">
-                                                    <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
-                                                    <button class="nav-button next" type="button" aria-label="次の写真">&#10095;</button>
-                                                </div>
-                                            </div>
-                                            <div class="thumbnail-gallery-container">
-                                                <div class='space_1 space_sp1'></div>
-                                                <div class="thumbnail-gallery">
-                                                    <div class="thumbnail active"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_1.webp" alt="8号外観のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_2.webp" alt="8号外観写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_3.webp" alt="8号入口写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_4.webp" alt="8号屋台区画のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_5.webp" alt="8号客席のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_6.webp" alt="8号厨房設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_7.webp" alt="8号シンク設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_8.webp" alt="8号カウンターのサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_9.webp" alt="8号照明設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_10.webp" alt="8号店舗内写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_11.webp" alt="8号共用部のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_8_12.webp" alt="8号区画写真のサムネイル"></div>
-                                                </div>
-                                                <div class="thumbnail-nav">
-                                                    <button class="thumb-button prev" type="button" aria-label="前のサムネイル">&#10094;</button>
-                                                    <button class="thumb-button next" type="button" aria-label="次のサムネイル">&#10095;</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="yafuso_vendor_room_info_029">
-                                    <dl>
-                                        <div>
-                                            <dt>床面積</dt>
-                                            <dd>12.96㎡ / 3.92坪</dd>
-                                        </div>
-                                        <div>
-                                            <dt>家賃</dt>
-                                            <dd>59,620円（税込）</dd>
-                                        </div>
-                                        <div>
-                                            <dt>共益費</dt>
-                                            <dd>13,750円</dd>
-                                        </div>
-                                        <div>
-                                            <dt>敷金 / 礼金</dt>
-                                            <dd>2ヶ月 / なし</dd>
-                                        </div>
-                                        <div>
-                                            <dt>保証金</dt>
-                                            <dd>1ヶ月</dd>
-                                        </div>
-                                        <div>
-                                            <dt>仲介手数料</dt>
-                                            <dd>1ヶ月</dd>
-                                        </div>
-                                        <div>
-                                            <dt>備考</dt>
-                                            <dd>家賃・共益費は消費税込み。毎月別途光熱費あり。店主様・従業員の方向け駐車場1〜2台無料</dd>
-                                        </div>
-                                    </dl>
-                                    <a href="https://www.e-uchina.net/bukken/jigyo/c-7389-3251030-0434/panorama.html?i=0" target="_blank" rel="noopener noreferrer">パノラマ内覧を見る</a>
-                                    <a href="#vendors_contact_form" class="yafuso_vendor_room_apply_029">お申込み・お問い合わせはこちら</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="yafuso_vendor_room_029">
-                            <div class="yafuso_vendor_room_head_029">
                                 <span>丸真本社ビル 1号</span>
                                 <h3>1号室｜22.41㎡（6.78坪）</h3>
                                 <p>横丁内でも広めのゆとりある区画。座席数を確保したい方や、<br class="pconly">厨房を広く使いたいメニュー構成にも対応できます。</p>
@@ -325,94 +234,6 @@ HTML;
                             </div>
                         </article>
 
-                        <article class="yafuso_vendor_room_029">
-                            <div class="yafuso_vendor_room_head_029">
-                                <span>丸真本社ビル 4号</span>
-                                <h3>4号室｜17㎡（5.14坪）</h3>
-                                <p>使いやすい中間サイズ。カウンター中心の一人営業から、テーブルを設けた小グループ対応まで、<br class="pconly">レイアウトの自由度が高い区画です。</p>
-                            </div>
-                            <div class="yafuso_vendor_room_body_029">
-                                <div class="yafuso_vendor_room_gallery_029">
-                                    <div class="gallery_thumbnail yafuso_vendor_gallery_029" data-gallery-id="vendors_room_4_gallery">
-                                        <div class="main-gallery">
-                                            <div class="main-slide cover">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_1.webp" alt="丸真本社ビル4号の屋内屋台区画" class="active">
-                                                <div class="overflow">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_2.webp" alt="丸真本社ビル4号の店舗内写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_3.webp" alt="丸真本社ビル4号のカウンター">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_4.webp" alt="丸真本社ビル4号の客席">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_5.webp" alt="丸真本社ビル4号の厨房設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_6.webp" alt="丸真本社ビル4号のシンク設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_7.webp" alt="丸真本社ビル4号の照明設備">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_8.webp" alt="丸真本社ビル4号の区画写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_9.webp" alt="丸真本社ビル4号の共用部">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_10.webp" alt="丸真本社ビル4号の店舗写真">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_11.webp" alt="丸真本社ビル4号の内覧写真">
-                                                </div>
-                                                <div class="gallery-nav">
-                                                    <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
-                                                    <button class="nav-button next" type="button" aria-label="次の写真">&#10095;</button>
-                                                </div>
-                                            </div>
-                                            <div class="thumbnail-gallery-container">
-                                                <div class='space_1 space_sp1'></div>
-                                                <div class="thumbnail-gallery">
-                                                    <div class="thumbnail active"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_1.webp" alt="4号屋内屋台区画のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_2.webp" alt="4号店舗内写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_3.webp" alt="4号カウンターのサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_4.webp" alt="4号客席のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_5.webp" alt="4号厨房設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_6.webp" alt="4号シンク設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_7.webp" alt="4号照明設備のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_8.webp" alt="4号区画写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_9.webp" alt="4号共用部のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_10.webp" alt="4号店舗写真のサムネイル"></div>
-                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?php echo $img; ?>/vendors_4_11.webp" alt="4号内覧写真のサムネイル"></div>
-                                                </div>
-                                                <div class="thumbnail-nav">
-                                                    <button class="thumb-button prev" type="button" aria-label="前のサムネイル">&#10094;</button>
-                                                    <button class="thumb-button next" type="button" aria-label="次のサムネイル">&#10095;</button>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="yafuso_vendor_room_info_029">
-                                    <dl>
-                                        <div>
-                                            <dt>床面積</dt>
-                                            <dd>17㎡ / 5.14坪</dd>
-                                        </div>
-                                        <div>
-                                            <dt>家賃</dt>
-                                            <dd>67,540円（税込）</dd>
-                                        </div>
-                                        <div>
-                                            <dt>共益費</dt>
-                                            <dd>13,750円</dd>
-                                        </div>
-                                        <div>
-                                            <dt>敷金 / 礼金</dt>
-                                            <dd>2ヶ月 / なし</dd>
-                                        </div>
-                                        <div>
-                                            <dt>保証金</dt>
-                                            <dd>1ヶ月</dd>
-                                        </div>
-                                        <div>
-                                            <dt>仲介手数料</dt>
-                                            <dd>1ヶ月</dd>
-                                        </div>
-                                        <div>
-                                            <dt>備考</dt>
-                                            <dd>家賃・共益費は消費税込み。毎月別途光熱費あり。店主様・従業員の方向け駐車場1〜2台無料</dd>
-                                        </div>
-                                    </dl>
-                                    <a href="https://www.e-uchina.net/bukken/jigyo/c-7389-3250228-0381/panorama.html?i=0" target="_blank" rel="noopener noreferrer">パノラマ内覧を見る</a>
-                                    <a href="#vendors_contact_form" class="yafuso_vendor_room_apply_029">お申込み・お問い合わせはこちら</a>
-                                </div>
-                            </div>
-                        </article>
                     </div>
                 </div>
             </section>
@@ -550,9 +371,7 @@ HTML;
                                     <label>電話番号 <b class="yafuso_required_badge_029">必須</b><input type="tel" name="tel" autocomplete="tel" required></label>
                                     <label>ご希望の区画 <b class="yafuso_required_badge_029">必須</b><select name="room" required>
                                             <option value="" selected disabled>選択してください</option>
-                                            <option>8号室</option>
                                             <option>1号室</option>
-                                            <option>4号室</option>
                                             <option>未定</option>
                                         </select></label>
                                 </div>

@@ -6332,7 +6332,7 @@ function mailform_validate_submission(array $post, array $conf): bool {
     }
 
     if (($post['form_type'] ?? '') === 'vendor_inquiry') {
-        $allowedRooms = ['8号室', '1号室', '4号室', '未定'];
+        $allowedRooms = ['1号室', '未定'];
         if (!in_array((string)$post['room'], $allowedRooms, true)) {
             return false;
         }
