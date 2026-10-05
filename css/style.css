@@ -10251,6 +10251,33 @@ body.products-modal-open {
   overflow-wrap: anywhere;
 }
 
+.yafuso_notice_list_029 {
+  grid-column: 2 / -1;
+}
+
+.yafuso_notice_list_029 li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+}
+
+.yafuso_notice_list_029 li + li {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e3e3e3;
+}
+
+.yafuso_notice_text_029 a {
+  color: #ef6199;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.yafuso_notice_text_029 a i {
+  margin-right: 6px;
+}
+
 @media screen and (max-width: 896px) {
   .yafuso_notice_029 {
     padding: 24px 0;
@@ -10266,6 +10293,15 @@ body.products-modal-open {
     padding-bottom: 12px;
     border-right: 0;
     border-bottom: 2px solid #e3e3e3;
+  }
+
+  .yafuso_notice_list_029 {
+    grid-column: auto;
+  }
+
+  .yafuso_notice_list_029 li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
   }
 }
 .yafuso_concept_029 {

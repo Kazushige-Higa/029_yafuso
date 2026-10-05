@@ -3,7 +3,7 @@ require_once './common.php';
 
 $page_title = "屋台のご紹介";
 $page_meta_title = "屋台のご紹介｜やふそ屋台村 ちょうちん横丁";
-$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まるカラオケ、ホルモン、ラーメン、沖縄料理、手羽先の各店舗をご紹介します。";
+$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まるカラオケ、ホルモン、ラーメン、沖縄料理、手羽先、海鮮の各店舗をご紹介します。";
 $page_meta_image = $ogp_image;
 $page_style = "";
 $use_yafuso_layout = true;
@@ -27,7 +27,7 @@ HTML;
                             <p class="yafuso_market_kicker_029">MARKET STALLS</p>
                             <h2>屋台のご紹介</h2>
                             <p class="yafuso_market_copy_029">個性あふれる屋台が、<br>あなたの一日を彩る</p>
-                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、カラオケ。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
+                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、海鮮、カラオケ。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
                             <div class="yafuso_market_hero_actions_029">
                                 <a href="#market_stalls_list"><i class="fa-solid fa-store" aria-hidden="true"></i>店舗を見る</a>
                                 <a href="#market_stalls_scene"><i class="fa-solid fa-route" aria-hidden="true"></i>使い方を見る</a>
@@ -641,6 +641,82 @@ HTML;
 
                                 </dl>
                                 <a class="yafuso_market_button_029" href="https://www.instagram.com/tebachu.tebasaki/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
+                            </div>
+                        </article>
+
+                        <article id="market_stalls_yafusoshoten" class="yafuso_market_shop_029">
+                            <div class="yafuso_market_shop_gallery_029">
+                                <div class="gallery_thumbnail yafuso_market_gallery_029" data-gallery-id="market_yafusoshoten_gallery">
+                                    <div class="main-gallery">
+                                        <div class="main-slide cover">
+                                            <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_1.webp" alt="大衆酒場 屋富祖商店の刺身盛り合わせ" class="active">
+                                            <div class="overflow">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_2.webp" alt="大衆酒場 屋富祖商店のカツオの藁焼き">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_menu_1.webp" alt="大衆酒場 屋富祖商店のドリンクメニューと寿司・丼メニュー">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_menu_2.webp" alt="大衆酒場 屋富祖商店のドリンクメニューと刺身・一品物・宴会コースメニュー">
+                                            </div>
+                                            <div class="gallery-nav">
+                                                <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
+                                                <button class="nav-button next" type="button" aria-label="次の写真">&#10095;</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumbnail-gallery-container">
+                                            <div class='space_1 space_sp1'></div>
+                                            <div class="thumbnail-gallery">
+                                                <div class="thumbnail active">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_1.webp" alt="刺身盛り合わせのサムネイル">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_2.webp" alt="カツオの藁焼きのサムネイル">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_menu_1.webp" alt="寿司・丼メニューのサムネイル">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/yafusoshoten_menu_2.webp" alt="刺身・一品物メニューのサムネイル">
+                                                </div>
+                                            </div>
+                                            <div class="thumbnail-nav">
+                                                <button class="thumb-button prev" type="button" aria-label="前のサムネイル">&#10094;</button>
+                                                <button class="thumb-button next" type="button" aria-label="次のサムネイル">&#10095;</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="yafuso_market_shop_body_029">
+                                <img decoding="async" class="yafuso_market_sns_icon_029" src="<?php echo $img; ?>/sns_yafusoshoten.webp" alt="屋富祖商店のSNSアイコン" loading="lazy">
+                                <h3>大衆酒場<span class="red">屋富祖商店</span></h3>
+                                <p class="yafuso_market_lead_029">2026年10月2日にオープンした、海鮮をメインとした居酒屋です。<br>
+                                    目の前で炎を上げるカツオの藁焼き、大将おまかせの刺身盛り、握り寿司や海鮮丼まで。旨い魚と旨い酒で、今日もよい一日を締めくくってください。</p>
+                                <ul class="yafuso_market_point_list_029">
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>藁の炎で香ばしく仕上げるカツオの藁焼き</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>握り寿司は1貫200円〜、一品物は300円〜</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>飲み放題1,000円〜、てっちり鍋・かにすきの宴会コースあり</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>ちょうちん横丁に入って右手のお店です</li>
+                                </ul>
+                            </div>
+                            <div class="yafuso_market_meta_029">
+                                <dl>
+                                    <div>
+                                        <dt><i class="fa-solid fa-fish" aria-hidden="true"></i>名物</dt>
+                                        <dd>カツオの藁焼き・海鮮料理</dd>
+                                    </div>
+                                    <div>
+                                        <dt><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>宴会</dt>
+                                        <dd>宴会コース 5,000円〜</dd>
+                                    </div>
+                                    <div>
+                                        <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>
+                                        <dd>毎週月曜日</dd>
+                                    </div>
+                                    <div>
+                                        <dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt>
+                                        <dd><a href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer">@yafusoshoten</a></dd>
+                                    </div>
+                                </dl>
+                                <a class="yafuso_market_button_029" href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
                             </div>
                         </article>
                     </div>

@@ -44,11 +44,23 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
         <div class="yafuso_notice_029">
             <div class="yafuso_single_029 yafuso_notice_box_029">
                 <h2 id="yafuso_notice_title" class="yafuso_notice_label_029 fs_22 fs_sp20">お知らせ</h2>
-                <time class="yafuso_notice_date_029 fs_16" datetime="2026-09-14">2026.09.14</time>
-                <div class="yafuso_notice_text_029 fs_16">
-                    <p><strong>9/21・22・23日の連休の営業についてのお知らせ。</strong></p>
-                    <p>連休や火曜祝日の場合は、連休・祝日期間中の最終日をお休みとさせていただきます。</p>
-                </div>
+                <ul class="yafuso_notice_list_029">
+                    <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-10-02">2026.10.02</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>海鮮をメインとした居酒屋「屋富祖商店」がオープンしました。</strong></p>
+                            <p>Instagramで最新情報配信中です。<br>
+                                <a href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>https://www.instagram.com/yafusoshoten/</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-09-14">2026.09.14</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>9/21・22・23日の連休の営業についてのお知らせ。</strong></p>
+                            <p>連休や火曜祝日の場合は、連休・祝日期間中の最終日をお休みとさせていただきます。</p>
+                        </div>
+                    </li>
+                </ul>
             </div>
         </div>
     </section>
@@ -251,6 +263,34 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                         </div>
                         <figure class="yafuso_shop_visual_029">
                             <img decoding="async" src="<?php echo $img; ?>/tebachu_1.webp" alt="手羽先居酒屋てばちゅ〜の看板イメージ" loading="lazy">
+                        </figure>
+                    </article>
+
+                    <article class="yafuso_shop_card_029 act inup">
+                        <div class="yafuso_shop_body_029">
+                            <img decoding="async" class="yafuso_shop_sns_icon_029" src="<?php echo $img; ?>/sns_yafusoshoten.webp" alt="大衆酒場 屋富祖商店のSNSアイコン" loading="lazy">
+                            <h3>大衆酒場<br><span class="red">屋富祖商店</span></h3>
+                            <p class="yafuso_shop_lead_029">2026年10月2日オープン！海鮮をメインとした居酒屋。<br>
+                                カツオの藁焼きや大将おまかせの刺身盛り、握り寿司に海鮮丼まで、旨い魚と旨い酒が楽しめます。</p>
+                            <ul class="yafuso_shop_points_029">
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>カツオの藁焼きを店内で焼き上げ</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>握り寿司1貫200円〜・一品物300円〜</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>飲み放題プラン・宴会コースあり</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>横丁に入って右手のお店です</li>
+                            </ul>
+                            <div class="yafuso_shop_meta_029">
+                                <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>毎週月曜日</span>
+                                <a href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>@yafusoshoten
+                                </a>
+                            </div>
+                            <div class="yafuso_shop_actions_029">
+                                <a class="yafuso_shop_detail_button_029" href="market_stalls.php#market_stalls_yafusoshoten">詳しくはコチラ</a>
+                                <a class="yafuso_shop_sns_button_029" href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>フォローする</a>
+                            </div>
+                        </div>
+                        <figure class="yafuso_shop_visual_029">
+                            <img decoding="async" src="<?php echo $img; ?>/yafusoshoten_1.webp" alt="大衆酒場 屋富祖商店の刺身盛り合わせ" loading="lazy">
                         </figure>
                     </article>
                 </div>
