@@ -140,10 +140,13 @@ $tiktok = "";
 $facebook = "";
 $x = "";
 
-// GA4測定IDは環境変数またはgit管理外のサイト設定から読み込みます。
+// Use the site measurement ID unless an environment or local setting overrides it.
 $configured_ga4_measurement_id = getenv('GA4_MEASUREMENT_ID');
 if ($configured_ga4_measurement_id === false || trim((string)$configured_ga4_measurement_id) === '') {
     $configured_ga4_measurement_id = $site_config['ga4_measurement_id'] ?? '';
+}
+if (trim((string)$configured_ga4_measurement_id) === '') {
+    $configured_ga4_measurement_id = 'G-NLZCLJXEJB';
 }
 $ga4_measurement_id = preg_match('/^G-[A-Z0-9]+$/', trim((string)$configured_ga4_measurement_id))
     ? trim((string)$configured_ga4_measurement_id)

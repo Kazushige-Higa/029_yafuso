@@ -7,6 +7,6 @@ return [
     'karaoke_reservation_mail_to' => 'karaoke-momotarou@marushin-v.co.jp',
     'vendor_inquiry_mail_to' => 'sm09021717224@yahoo.co.jp',
 
-    // GA4測定ID。未設定時はGA4タグを出力しません。
+    // GA4 measurement ID override. Leave blank to use the site default.
     'ga4_measurement_id' => '',
 ];
