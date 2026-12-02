@@ -3,7 +3,7 @@ require_once './common.php';
 
 $page_title = "屋台のご紹介";
 $page_meta_title = "屋台のご紹介｜やふそ屋台村 ちょうちん横丁";
-$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まるカラオケ、ホルモン、ラーメン、沖縄料理、手羽先、海鮮の各店舗をご紹介します。";
+$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まるカラオケ、ホルモン、ラーメン、沖縄料理、手羽先、海鮮、餃子の各店舗をご紹介します。";
 $page_meta_image = $ogp_image;
 $page_style = "";
 $use_yafuso_layout = true;
@@ -27,7 +27,7 @@ HTML;
                             <p class="yafuso_market_kicker_029">MARKET STALLS</p>
                             <h2>屋台のご紹介</h2>
                             <p class="yafuso_market_copy_029">個性あふれる屋台が、<br>あなたの一日を彩る</p>
-                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、海鮮、カラオケ。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
+                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、海鮮、餃子、カラオケ。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
                             <div class="yafuso_market_hero_actions_029">
                                 <a href="#market_stalls_list"><i class="fa-solid fa-store" aria-hidden="true"></i>店舗を見る</a>
                                 <a href="#market_stalls_scene"><i class="fa-solid fa-route" aria-hidden="true"></i>使い方を見る</a>
@@ -717,6 +717,68 @@ HTML;
                                     </div>
                                 </dl>
                                 <a class="yafuso_market_button_029" href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
+                            </div>
+                        </article>
+
+                        <article id="market_stalls_hiroki" class="yafuso_market_shop_029">
+                            <div class="yafuso_market_shop_gallery_029">
+                                <div class="gallery_thumbnail yafuso_market_gallery_029" data-gallery-id="market_hiroki_gallery">
+                                    <div class="main-gallery">
+                                        <div class="main-slide cover">
+                                            <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の焼き餃子と具材の断面" class="active">
+                                            <div class="overflow">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_topping.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のトッピングを添えた餃子">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_plate.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の皿に並べた餃子">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_dish.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のソースをかけた一品料理">
+                                            </div>
+                                            <div class="gallery-nav">
+                                                <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
+                                                <button class="nav-button next" type="button" aria-label="次の写真">&#10095;</button>
+                                            </div>
+                                        </div>
+
+                                        <div class="thumbnail-gallery-container">
+                                            <div class='space_1 space_sp1'></div>
+                                            <div class="thumbnail-gallery">
+                                                <div class="thumbnail active">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の焼き餃子と具材の断面">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_topping.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のトッピングを添えた餃子">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_plate.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の皿に並べた餃子">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_dish.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のソースをかけた一品料理">
+                                                </div>
+                                            </div>
+                                            <div class="thumbnail-nav">
+                                                <button class="thumb-button prev" type="button" aria-label="前のサムネイル">&#10094;</button>
+                                                <button class="thumb-button next" type="button" aria-label="次のサムネイル">&#10095;</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="yafuso_market_shop_body_029">
+                                <img decoding="async" class="yafuso_market_sns_icon_029" src="<?= htmlspecialchars(yafuso_url('/image/sns_hiroki.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のSNSアイコン" loading="lazy">
+                                <h3>ひろきの餃子<br><span class="red">屋富祖<br>ちょうちん横丁店</span></h3>
+                                <p class="yafuso_market_lead_029">たれなしでもおいしい餃子を、ちょうちん横丁で。香ばしく焼き上げた餃子を囲んで、気軽に一杯楽しみませんか。</p>
+                                <ul class="yafuso_market_point_list_029">
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>たれなしでもおいしい餃子</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>営業時間は18:00〜23:00</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>定休日は毎週月・火・水曜日</li>
+                                </ul>
+                            </div>
+                            <div class="yafuso_market_meta_029">
+                                <dl>
+                                    <div><dt><i class="fa-solid fa-utensils" aria-hidden="true"></i>名物</dt><dd>餃子</dd></div>
+                                    <div><dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt><dd>18:00〜23:00</dd></div>
+                                    <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt><dd>毎週月・火・水曜日</dd></div>
+                                    <div><dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt><dd><a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer">@hirokinogyoza</a></dd></div>
+                                </dl>
+                                <a class="yafuso_market_button_029" href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
                             </div>
                         </article>
                     </div>

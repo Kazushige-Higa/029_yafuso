@@ -249,6 +249,13 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
                             <small>@tebachu.tebasaki</small>
                           </a>
                         </li>
+                        <li>
+                          <a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer">
+                            <img src="<?= htmlspecialchars(yafuso_url('/image/sns_hiroki.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のInstagramアイコン" loading="lazy">
+                            <span>ひろきの餃子<br>屋富祖ちょうちん横丁店</span>
+                            <small>@hirokinogyoza</small>
+                          </a>
+                        </li>
                       </ul>
                     </div>
                   </nav>

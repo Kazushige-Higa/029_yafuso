@@ -293,6 +293,30 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                             <img decoding="async" src="<?php echo $img; ?>/yafusoshoten_1.webp" alt="大衆酒場 屋富祖商店の刺身盛り合わせ" loading="lazy">
                         </figure>
                     </article>
+
+                    <article class="yafuso_shop_card_029 act inup">
+                        <div class="yafuso_shop_body_029">
+                            <img decoding="async" class="yafuso_shop_sns_icon_029" src="<?= htmlspecialchars(yafuso_url('/image/sns_hiroki.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のSNSアイコン" loading="lazy">
+                            <h3>ひろきの餃子<br><span class="red">屋富祖<br>ちょうちん横丁店</span></h3>
+                            <p class="yafuso_shop_lead_029">たれなしでもおいしい餃子を、ちょうちん横丁で。香ばしく焼き上げた餃子を囲んで、気軽に一杯楽しみませんか。</p>
+                            <ul class="yafuso_shop_points_029">
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>たれなしでもおいしい餃子</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>営業時間は18:00〜23:00</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>定休日は毎週月・火・水曜日</li>
+                            </ul>
+                            <div class="yafuso_shop_meta_029">
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>18:00〜23:00</span>
+                                <a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>@hirokinogyoza</a>
+                            </div>
+                            <div class="yafuso_shop_actions_029">
+                                <a class="yafuso_shop_detail_button_029" href="market_stalls.php#market_stalls_hiroki">詳しくはコチラ</a>
+                                <a class="yafuso_shop_sns_button_029" href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>フォローする</a>
+                            </div>
+                        </div>
+                        <figure class="yafuso_shop_visual_029">
+                            <img decoding="async" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の焼き餃子と具材の断面" loading="lazy">
+                        </figure>
+                    </article>
                 </div>
             </div>
         </div>
