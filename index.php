@@ -46,6 +46,15 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                 <h2 id="yafuso_notice_title" class="yafuso_notice_label_029 fs_22 fs_sp20">お知らせ</h2>
                 <ul class="yafuso_notice_list_029">
                     <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-02">2026.12.02</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>「ひろきの餃子 屋富祖ちょうちん横丁店」を店舗紹介に追加しました。</strong></p>
+                            <p>たれなしでもおいしい餃子を、ちょうちん横丁でお楽しみください。<br>
+                                <a href="market_stalls.php#market_stalls_hiroki">店舗の詳しい情報はこちら</a></p>
+                            <p><a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagramで最新情報を見る</a></p>
+                        </div>
+                    </li>
+                    <li>
                         <time class="yafuso_notice_date_029 fs_16" datetime="2026-10-02">2026.10.02</time>
                         <div class="yafuso_notice_text_029 fs_16">
                             <p><strong>海鮮をメインとした居酒屋「屋富祖商店」がオープンしました。</strong></p>
