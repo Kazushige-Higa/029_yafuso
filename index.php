@@ -46,6 +46,24 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                 <h2 id="yafuso_notice_title" class="yafuso_notice_label_029 fs_22 fs_sp20">お知らせ</h2>
                 <ul class="yafuso_notice_list_029">
                     <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-09">2026.12.09</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>屋台ラーメンとくのぶが「ひるのぶ」として昼営業を始めました。</strong></p>
+                            <p>現在お試しで、毎週水曜日11:30から営業しています。ラストオーダーは14:00です。<br>
+                                <a href="market_stalls.php#market_stalls_tokunobu">店舗の詳しい情報はこちら</a></p>
+                        </div>
+                    </li>
+                    <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-09">2026.12.09</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>「JBOWL浦添店」がちょうちん横丁にオープンしました。</strong></p>
+                            <p>もったり食感のアサイーボウルと、濃厚なグリークヨーグルトの専門店です。<br>
+                                <a href="market_stalls.php#market_stalls_jbowl">店舗の詳しい情報はこちら</a></p>
+                            <p><a href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagramで最新情報を見る</a></p>
+                        </div>
+                    </li>
+
+                    <li>
                         <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-02">2026.12.02</time>
                         <div class="yafuso_notice_text_029 fs_16">
                             <p><strong>「ひろきの餃子 屋富祖ちょうちん横丁店」を店舗紹介に追加しました。</strong></p>
@@ -204,7 +222,8 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>ラーメン一杯だけでのご利用も、どうぞお気軽に</li>
                             </ul>
                             <div class="yafuso_shop_meta_029">
-                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>18:00 - 2:00</span>
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>夜 18:00 - 2:00</span>
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>ひるのぶ（お試し営業）：毎週水曜日 11:30〜（L.O.14:00）</span>
                                 <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>毎週月曜日</span>
                                 <a href="https://www.instagram.com/tokunobuyatairamen/" target="_blank" rel="noopener noreferrer">
                                     <i class="fa-brands fa-instagram" aria-hidden="true"></i>@tokunobuyatairamen
@@ -324,6 +343,30 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
                         </div>
                         <figure class="yafuso_shop_visual_029">
                             <img decoding="async" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の焼き餃子と具材の断面" loading="lazy">
+                        </figure>
+                    </article>
+
+                    <article class="yafuso_shop_card_029 act inup">
+                        <div class="yafuso_shop_body_029">
+                            <img decoding="async" class="yafuso_shop_sns_icon_029" src="<?= htmlspecialchars(yafuso_url('/image/sns_jbowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のSNSアイコン" loading="lazy">
+                            <h3><span class="red">JBOWL</span>浦添店</h3>
+                            <p class="yafuso_shop_lead_029">夜でも楽しめる、もったり食感のアサイーボウルと濃厚なグリークヨーグルトの専門店。横丁でのお食事や飲み会のあとに、スイーツはいかがですか。</p>
+                            <ul class="yafuso_shop_points_029">
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>アサイーボウル＆グリークヨーグルト</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>写真を撮って楽しめる撮影スペースあり</li>
+                            </ul>
+                            <div class="yafuso_shop_meta_029">
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間はInstagramストーリーでご案内</span>
+                                <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>毎週月曜日定休</span>
+                                <a href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>@jbowl_urasoe</a>
+                            </div>
+                            <div class="yafuso_shop_actions_029">
+                                <a class="yafuso_shop_detail_button_029" href="market_stalls.php#market_stalls_jbowl">詳しくはコチラ</a>
+                                <a class="yafuso_shop_sns_button_029" href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>フォローする</a>
+                            </div>
+                        </div>
+                        <figure class="yafuso_shop_visual_029">
+                            <img decoding="async" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_bowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツやビスケットを添えたボウル" loading="lazy">
                         </figure>
                     </article>
                 </div>

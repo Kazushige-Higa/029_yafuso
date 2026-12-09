@@ -432,7 +432,7 @@ HTML;
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt>
-                                        <dd>18:00 〜 2:00</dd>
+                                        <dd>夜 18:00 〜 2:00<br>ひるのぶ（お試し営業）：毎週水曜日 11:30〜（L.O.14:00）</dd>
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>
@@ -779,6 +779,38 @@ HTML;
                                     <div><dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt><dd><a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer">@hirokinogyoza</a></dd></div>
                                 </dl>
                                 <a class="yafuso_market_button_029" href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
+                            </div>
+                        </article>
+
+                        <article id="market_stalls_jbowl" class="yafuso_market_shop_029">
+                            <div class="yafuso_market_shop_gallery_029">
+                                <div class="gallery_thumbnail yafuso_market_gallery_029" data-gallery-id="market_jbowl_gallery">
+                                    <div class="main-gallery">
+                                        <div class="main-slide cover">
+                                            <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_bowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツやビスケットを添えたボウル" class="active">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="yafuso_market_shop_body_029">
+                                <img decoding="async" class="yafuso_market_sns_icon_029" src="<?= htmlspecialchars(yafuso_url('/image/sns_jbowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のSNSアイコン" loading="lazy">
+                                <h3><span class="red">JBOWL</span>浦添店</h3>
+                                <p class="yafuso_market_lead_029">ちょうちん横丁にオープンした、アサイーボウルとグリークヨーグルトの専門店です。もったり食感のアサイーや濃厚なグリークヨーグルトを、夜でもお楽しみいただけます。</p>
+                                <ul class="yafuso_market_point_list_029">
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>もったり食感のアサイーボウル</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>濃厚なグリークヨーグルト</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>商品と小物を組み合わせて撮影できるスペースあり</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>ちょうちん横丁内7番エリア</li>
+                                </ul>
+                            </div>
+                            <div class="yafuso_market_meta_029">
+                                <dl>
+                                    <div><dt><i class="fa-solid fa-utensils" aria-hidden="true"></i>メニュー</dt><dd>アサイーボウル・グリークヨーグルト</dd></div>
+                                    <div><dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt><dd>Instagramストーリーでご案内</dd></div>
+                                    <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt><dd>毎週月曜日</dd></div>
+                                    <div><dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt><dd><a href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer">@jbowl_urasoe</a></dd></div>
+                                </dl>
+                                <a class="yafuso_market_button_029" href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
                             </div>
                         </article>
                     </div>
