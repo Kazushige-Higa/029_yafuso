@@ -601,6 +601,16 @@
 
 .yafuso_notice_list_029 {
   grid-column: 2 / -1;
+  max-height: var(--yafuso_notice_height, 320px);
+  overflow-y: scroll;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  padding-right: 14px;
+
+  &::-webkit-scrollbar { width: 10px; }
+  &::-webkit-scrollbar-track { background: #e3e3e3; border-radius: 5px; }
+  &::-webkit-scrollbar-thumb { background: #ef6199; border-radius: 5px; }
+  &:focus-visible { outline: 2px solid #ef6199; outline-offset: 4px; }
 }
 
 .yafuso_notice_list_029 li {
@@ -646,6 +656,7 @@
   }
 
   .yafuso_notice_list_029 {
+    max-height: var(--yafuso_notice_height, 240px);
     grid-column: auto;
   }
 

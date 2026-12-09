@@ -7,7 +7,7 @@ $page_meta_description = "浦添市屋富祖にある屋内型屋台村「ちょ
 $page_meta_image = $ogp_image;
 $page_style = "";
 $use_yafuso_layout = true;
-$page_script = '<script src="js/slider_fullslider.js" defer></script>';
+$page_script = '<script src="js/slider_fullslider.js" defer></script><script src="js/notice_scroll.js" defer></script>';
 ?>
 <?php include_once './header.php'; ?>
 
@@ -44,7 +44,7 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script>';
         <div class="yafuso_notice_029">
             <div class="yafuso_single_029 yafuso_notice_box_029">
                 <h2 id="yafuso_notice_title" class="yafuso_notice_label_029 fs_22 fs_sp20">お知らせ</h2>
-                <ul class="yafuso_notice_list_029">
+                <ul class="yafuso_notice_list_029" tabindex="0" aria-label="お知らせ一覧（スクロールして過去のお知らせを表示）">
                     <li>
                         <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-09">2026.12.09</time>
                         <div class="yafuso_notice_text_029 fs_16">

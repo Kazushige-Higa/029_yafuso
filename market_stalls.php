@@ -788,6 +788,33 @@ HTML;
                                     <div class="main-gallery">
                                         <div class="main-slide cover">
                                             <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_bowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツやビスケットを添えたボウル" class="active">
+                                            <div class="overflow">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_02.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のアサイーボウルの紹介">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_03.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のもったり食感のアサイー">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_04.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツを添えたボウルのオープン案内">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_05.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のオープン案内">
+                                                <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_06.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店の12月8日から13日までのオープンイベント案内">
+                                            </div>
+                                            <div class="gallery-nav">
+                                                <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
+                                                <button class="nav-button next" type="button" aria-label="次の写真">&#10095;</button>
+                                            </div>
+                                        </div>
+                                        <div class="thumbnail-gallery-container">
+                                            <div class="thumbnail-gallery-wrapper">
+                                                <div class="thumbnail-gallery">
+                                                    <div class="thumbnail active"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_bowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツやビスケットを添えたボウル"></div>
+                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_02.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のアサイーボウルの紹介"></div>
+                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_03.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のもったり食感のアサイー"></div>
+                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_04.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のフルーツを添えたボウルのオープン案内"></div>
+                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_05.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のオープン案内"></div>
+                                                    <div class="thumbnail"><img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/jbowl_gallery_06.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店の12月8日から13日までのオープンイベント案内"></div>
+                                                </div>
+                                            </div>
+                                            <div class="thumbnail-nav">
+                                                <button class="thumb-button prev" type="button" aria-label="前のサムネイル">&#10094;</button>
+                                                <button class="thumb-button next" type="button" aria-label="次のサムネイル">&#10095;</button>
+                                            </div>
                                         </div>
                                     </div>
                                 </div>

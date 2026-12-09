@@ -10252,7 +10252,27 @@ body.products-modal-open {
 }
 
 .yafuso_notice_list_029 {
-  grid-column: 2 / -1;
+  grid-column: 2/-1;
+  max-height: var(--yafuso_notice_height, 320px);
+  overflow-y: scroll;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  padding-right: 14px;
+}
+.yafuso_notice_list_029::-webkit-scrollbar {
+  width: 10px;
+}
+.yafuso_notice_list_029::-webkit-scrollbar-track {
+  background: #e3e3e3;
+  border-radius: 5px;
+}
+.yafuso_notice_list_029::-webkit-scrollbar-thumb {
+  background: #ef6199;
+  border-radius: 5px;
+}
+.yafuso_notice_list_029:focus-visible {
+  outline: 2px solid #ef6199;
+  outline-offset: 4px;
 }
 
 .yafuso_notice_list_029 li {
@@ -10294,11 +10314,10 @@ body.products-modal-open {
     border-right: 0;
     border-bottom: 2px solid #e3e3e3;
   }
-
   .yafuso_notice_list_029 {
+    max-height: var(--yafuso_notice_height, 240px);
     grid-column: auto;
   }
-
   .yafuso_notice_list_029 li {
     grid-template-columns: minmax(0, 1fr);
     gap: 4px;
