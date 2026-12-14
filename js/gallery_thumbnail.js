@@ -53,7 +53,7 @@ class Gallery {
             return;
         }
 
-        const containerWidth = this.thumbnailGallery.parentElement?.clientWidth || 0;
+        const containerWidth = this.thumbnailGallery.clientWidth;
         const thumbnailStart = index * thumbnailStep;
         const thumbnailEnd = thumbnailStart + this.thumbnails[index].offsetWidth;
         const currentLeft = -this.thumbnailPosition;
@@ -65,7 +65,7 @@ class Gallery {
             this.thumbnailPosition = -(thumbnailEnd - containerWidth);
         }
 
-        const maxPosition = Math.min(0, -(this.thumbnails.length * thumbnailStep - (thumbnailStep - this.getThumbnailGap()) - containerWidth));
+        const maxPosition = Math.min(0, containerWidth - (this.thumbnails.length * thumbnailStep - this.getThumbnailGap()));
         this.thumbnailPosition = Math.max(Math.min(this.thumbnailPosition, 0), maxPosition);
         this.thumbnailGallery.style.transform = `translateX(${this.thumbnailPosition}px)`;
     }
@@ -87,8 +87,8 @@ class Gallery {
         const visibleCount = this.getVisibleThumbnailCount(thumbnailStep);
         if (this.thumbnails.length <= visibleCount) return;
 
-        const containerWidth = this.thumbnailGallery.parentElement?.clientWidth || 0;
-        const maxPosition = Math.min(0, -(this.thumbnails.length * thumbnailStep - (thumbnailStep - this.getThumbnailGap()) - containerWidth));
+        const containerWidth = this.thumbnailGallery.clientWidth;
+        const maxPosition = Math.min(0, containerWidth - (this.thumbnails.length * thumbnailStep - this.getThumbnailGap()));
         this.thumbnailPosition = Math.max(this.thumbnailPosition - thumbnailStep, maxPosition);
         this.thumbnailGallery.style.transform = `translateX(${this.thumbnailPosition}px)`;
     }
@@ -113,7 +113,7 @@ class Gallery {
     }
 
     getVisibleThumbnailCount(thumbnailStep) {
-        const containerWidth = this.thumbnailGallery.parentElement?.clientWidth || 0;
+        const containerWidth = this.thumbnailGallery.clientWidth;
         if (!containerWidth || !thumbnailStep) return 1;
         return Math.max(1, Math.floor((containerWidth + this.getThumbnailGap()) / thumbnailStep));
     }

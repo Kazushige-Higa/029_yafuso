@@ -250,10 +250,24 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
                           </a>
                         </li>
                         <li>
+                          <a href="https://www.instagram.com/yafusoshoten/" target="_blank" rel="noopener noreferrer">
+                            <img src="<?php echo $img; ?>/sns_yafusoshoten.webp" alt="屋富祖商店のInstagramアイコン" loading="lazy">
+                            <span>大衆酒場<br>屋富祖商店</span>
+                            <small>@yafusoshoten</small>
+                          </a>
+                        </li>
+                        <li>
                           <a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer">
                             <img src="<?= htmlspecialchars(yafuso_url('/image/sns_hiroki.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のInstagramアイコン" loading="lazy">
                             <span>ひろきの餃子<br>屋富祖ちょうちん横丁店</span>
                             <small>@hirokinogyoza</small>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="https://www.instagram.com/jbowl_urasoe/" target="_blank" rel="noopener noreferrer">
+                            <img src="<?= htmlspecialchars(yafuso_url('/image/sns_jbowl.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="JBOWL浦添店のInstagramアイコン" loading="lazy">
+                            <span>JBOWL<br>浦添店</span>
+                            <small>@jbowl_urasoe</small>
                           </a>
                         </li>
                       </ul>

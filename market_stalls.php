@@ -730,6 +730,9 @@ HTML;
                                                 <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_topping.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のトッピングを添えた餃子">
                                                 <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_gyoza_plate.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の皿に並べた餃子">
                                                 <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_dish.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のソースをかけた一品料理">
+                                                <img style="object-fit: contain;" decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_1.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の餃子各種とよだれ鶏のメニュー">
+                                                <img style="object-fit: contain;" decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_2.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のせんべろと飲み放題のメニュー">
+                                                <img style="object-fit: contain;" decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_3.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のよだれ鶏のメニュー">
                                             </div>
                                             <div class="gallery-nav">
                                                 <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
@@ -751,6 +754,15 @@ HTML;
                                                 </div>
                                                 <div class="thumbnail">
                                                     <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_dish.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のソースをかけた一品料理">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_1.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子の餃子各種とよだれ鶏のメニュー">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_2.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のせんべろと飲み放題のメニュー">
+                                                </div>
+                                                <div class="thumbnail">
+                                                    <img decoding="async" loading="lazy" src="<?= htmlspecialchars(yafuso_url('/image/hiroki_menu_3.webp'), ENT_QUOTES, 'UTF-8') ?>" alt="ひろきの餃子のよだれ鶏のメニュー">
                                                 </div>
                                             </div>
                                             <div class="thumbnail-nav">
