@@ -779,15 +779,15 @@ HTML;
                                 <p class="yafuso_market_lead_029">たれなしでもおいしい餃子を、ちょうちん横丁で。香ばしく焼き上げた餃子を囲んで、気軽に一杯楽しみませんか。</p>
                                 <ul class="yafuso_market_point_list_029">
                                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>たれなしでもおいしい餃子</li>
-                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>営業時間は18:00〜23:00</li>
-                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>定休日は毎週月・火・水曜日</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>夜の営業時間は18:00〜23:00</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>水曜日はお試しで昼営業</li>
                                 </ul>
                             </div>
                             <div class="yafuso_market_meta_029">
                                 <dl>
                                     <div><dt><i class="fa-solid fa-utensils" aria-hidden="true"></i>名物</dt><dd>餃子</dd></div>
-                                    <div><dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt><dd>18:00〜23:00</dd></div>
-                                    <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt><dd>毎週月・火・水曜日</dd></div>
+                                    <div><dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt><dd>夜 18:00〜23:00<br>水曜日はお試しで昼営業</dd></div>
+                                    <div><dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>夜の定休日</dt><dd>毎週月・火・水曜日</dd></div>
                                     <div><dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt><dd><a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer">@hirokinogyoza</a></dd></div>
                                 </dl>
                                 <a class="yafuso_market_button_029" href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>

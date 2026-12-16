@@ -46,6 +46,13 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                 <h2 id="yafuso_notice_title" class="yafuso_notice_label_029 fs_22 fs_sp20">お知らせ</h2>
                 <ul class="yafuso_notice_list_029" tabindex="0" aria-label="お知らせ一覧（スクロールして過去のお知らせを表示）">
                     <li>
+                        <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-16">2026.12.16</time>
+                        <div class="yafuso_notice_text_029 fs_16">
+                            <p><strong>「ひろきの餃子」も水曜日にお試しで昼営業を始めます。</strong></p>
+                            <p><a href="market_stalls.php#market_stalls_hiroki">店舗の詳しい情報はこちら</a></p>
+                        </div>
+                    </li>
+                    <li>
                         <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-09">2026.12.09</time>
                         <div class="yafuso_notice_text_029 fs_16">
                             <p><strong>屋台ラーメンとくのぶが「ひるのぶ」として昼営業を始めました。</strong></p>
@@ -329,11 +336,11 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                             <p class="yafuso_shop_lead_029">たれなしでもおいしい餃子を、ちょうちん横丁で。香ばしく焼き上げた餃子を囲んで、気軽に一杯楽しみませんか。</p>
                             <ul class="yafuso_shop_points_029">
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>たれなしでもおいしい餃子</li>
-                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>営業時間は18:00〜23:00</li>
-                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>定休日は毎週月・火・水曜日</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>夜の定休日は毎週月・火・水曜日</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>水曜日はお試しで昼営業</li>
                             </ul>
                             <div class="yafuso_shop_meta_029">
-                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>18:00〜23:00</span>
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>夜 18:00〜23:00</span>
                                 <a href="https://www.instagram.com/hirokinogyoza/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>@hirokinogyoza</a>
                             </div>
                             <div class="yafuso_shop_actions_029">
