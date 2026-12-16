@@ -48,8 +48,9 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                     <li>
                         <time class="yafuso_notice_date_029 fs_16" datetime="2026-12-16">2026.12.16</time>
                         <div class="yafuso_notice_text_029 fs_16">
-                            <p><strong>「ひろきの餃子」も水曜日にお試しで昼営業を始めます。</strong></p>
-                            <p><a href="market_stalls.php#market_stalls_hiroki">店舗の詳しい情報はこちら</a></p>
+                            <p><strong>「ひろきの餃子」も水曜日にお試しでランチ営業を始めました。</strong></p>
+                            <p>ランチの営業時間は12:00〜14:00です。<br>
+                                <a href="market_stalls.php#market_stalls_hiroki">店舗の詳しい情報はこちら</a></p>
                         </div>
                     </li>
                     <li>
@@ -337,7 +338,7 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                             <ul class="yafuso_shop_points_029">
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>たれなしでもおいしい餃子</li>
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>夜の定休日は毎週月・火・水曜日</li>
-                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>水曜日はお試しで昼営業</li>
+                                <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>水曜ランチ（お試し）12:00〜14:00</li>
                             </ul>
                             <div class="yafuso_shop_meta_029">
                                 <span><i class="fa-regular fa-clock" aria-hidden="true"></i>夜 18:00〜23:00</span>
