@@ -204,13 +204,13 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                             <div class="yafuso_shop_meta_029">
                                 <span><i class="fa-regular fa-clock" aria-hidden="true"></i>18:00 - 2:00</span>
                                 <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>毎週月曜日</span>
-                                <a href="https://www.instagram.com/horumon_okada/" target="_blank" rel="noopener noreferrer">
-                                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>@horumon_okada
+                                <a href="https://www.instagram.com/okada_yafuso/" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>@okada_yafuso
                                 </a>
                             </div>
                             <div class="yafuso_shop_actions_029">
                                 <a class="yafuso_shop_detail_button_029" href="market_stalls.php#market_stalls_okada">詳しくはコチラ</a>
-                                <a class="yafuso_shop_sns_button_029" href="https://www.instagram.com/horumon_okada/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>フォローする</a>
+                                <a class="yafuso_shop_sns_button_029" href="https://www.instagram.com/okada_yafuso/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i>フォローする</a>
                             </div>
                         </div>
                         <figure class="yafuso_shop_visual_029">

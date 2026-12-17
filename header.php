@@ -227,10 +227,10 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
                           </a>
                         </li>
                         <li>
-                          <a href="https://www.instagram.com/horumon_okada/" target="_blank" rel="noopener noreferrer">
+                          <a href="https://www.instagram.com/okada_yafuso/" target="_blank" rel="noopener noreferrer">
                             <img src="<?php echo $img; ?>/sns_okada.webp" alt="大衆横丁 おか田のInstagramアイコン" loading="lazy">
                             <span>大衆横丁<br>おか田</span>
-                            <small>@horumon_okada</small>
+                            <small>@okada_yafuso</small>
                           </a>
                         </li>
                         <li>

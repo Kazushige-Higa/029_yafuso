@@ -361,10 +361,10 @@ HTML;
                                     </div>
                                     <div>
                                         <dt><i class="fa-brands fa-instagram" aria-hidden="true"></i>Instagram</dt>
-                                        <dd><a href="https://www.instagram.com/horumon_okada/" target="_blank" rel="noopener noreferrer">@horumon_okada</a></dd>
+                                        <dd><a href="https://www.instagram.com/okada_yafuso/" target="_blank" rel="noopener noreferrer">@okada_yafuso</a></dd>
                                     </div>
                                 </dl>
-                                <a class="yafuso_market_button_029" href="https://www.instagram.com/horumon_okada/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
+                                <a class="yafuso_market_button_029" href="https://www.instagram.com/okada_yafuso/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagramへ</a>
                             </div>
                         </article>
 
