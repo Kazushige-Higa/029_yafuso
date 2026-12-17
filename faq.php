@@ -37,10 +37,15 @@ include_once './header.php';
 <main id="faq" class="yafuso_faq_029">
     <h1>よくある質問</h1>
     <p>最終更新日：<time datetime="<?= $updated->format('Y-m-d') ?>"><?= $updated->format('Y年n月j日') ?></time></p>
+    <nav class="faq_categories" aria-label="質問のカテゴリー">
+        <?php foreach ($faq_groups as $first => $label): ?>
+            <a href="#faq-group-<?= $first ?>"><?= $label ?></a>
+        <?php endforeach; ?>
+    </nav>
     <?php foreach ($page_schema['mainEntity'] as $index => $item): ?>
         <?php $number = $index + 1; ?>
         <?php if (isset($faq_groups[$number])): ?>
-            <h2><?= $faq_groups[$number] ?></h2>
+            <h2 id="faq-group-<?= $number ?>"><?= $faq_groups[$number] ?></h2>
         <?php endif; ?>
         <details>
             <summary><?= htmlspecialchars($item['name'], ENT_QUOTES, 'UTF-8') ?></summary>

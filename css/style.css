@@ -15709,3 +15709,100 @@ body.products-modal-open {
   font: bold 1.3em/1 Arial, sans-serif;
   color: var(--yafuso_red_dark);
 }
+
+.yafuso_faq_029 .faq_categories {
+  display: none;
+}
+
+@media (min-width: 897px) {
+  .yafuso_faq_029 {
+    width: min(90%, 1000px);
+    padding-top: clamp(132px, 10vw, 158px);
+  }
+
+  .yafuso_faq_029 h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    color: var(--yafuso_black);
+    text-shadow: 0 3px #fff8d5;
+  }
+
+  .yafuso_faq_029 h1::before,
+  .yafuso_faq_029 h1::after {
+    content: "";
+    width: 74px;
+    height: 88px;
+    background: url("../images/chouchin.webp") center / contain no-repeat;
+  }
+
+  .yafuso_faq_029 .faq_categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 30px;
+  }
+
+  .yafuso_faq_029 .faq_categories a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    padding: 14px;
+    border-radius: 8px;
+    background: var(--yafuso_red_dark);
+    box-shadow: 0 4px #790900;
+    color: white;
+    font-weight: 900;
+    text-decoration: none;
+  }
+
+  .yafuso_faq_029 .faq_categories a::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border: solid var(--yafuso_yellow);
+    border-width: 0 3px 3px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  .yafuso_faq_029 .faq_categories a:hover {
+    background: var(--yafuso_red);
+  }
+
+  .yafuso_faq_029 h2 {
+    scroll-margin-top: 120px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    color: var(--yafuso_black);
+  }
+
+  .yafuso_faq_029 h2::before,
+  .yafuso_faq_029 h2::after {
+    content: "";
+    flex: 1;
+    border-top: 2px solid var(--yafuso_line);
+  }
+
+  .yafuso_faq_029 summary::before {
+    background: var(--yafuso_red_dark);
+    color: white;
+    border-radius: 50%;
+    width: 36px;
+    line-height: 36px;
+    text-align: center;
+    font-size: 21px;
+  }
+
+  .yafuso_faq_029 summary {
+    grid-template-columns: 36px 1fr auto;
+    gap: 18px;
+  }
+
+  .yafuso_faq_029 details[open],
+  .yafuso_faq_029 details:hover {
+    border-color: var(--yafuso_red_dark);
+  }
+}

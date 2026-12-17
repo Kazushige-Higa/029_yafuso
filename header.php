@@ -129,7 +129,7 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
   <link href="https://cdn.rs-sys.jp/lib/reset/reset.css" rel="stylesheet">
   <link href="<?= htmlspecialchars(yafuso_url('/css/reset.css'), ENT_QUOTES, 'UTF-8') ?>" rel="stylesheet">
   <link href="<?= htmlspecialchars(yafuso_url('/css/setting.css'), ENT_QUOTES, 'UTF-8') ?>" rel="stylesheet">
-  <link href="<?= htmlspecialchars(yafuso_url('/css/style.css'), ENT_QUOTES, 'UTF-8') ?>" rel="stylesheet">
+  <link href="<?= htmlspecialchars(yafuso_url('/css/style.css') . '?v=' . filemtime(__DIR__ . '/css/style.css'), ENT_QUOTES, 'UTF-8') ?>" rel="stylesheet">
   <link href="<?= htmlspecialchars(yafuso_url('/css/animation_scroll.css'), ENT_QUOTES, 'UTF-8') ?>" rel="stylesheet">
   <link href="https://use.fontawesome.com/releases/v6.1.2/css/all.css" rel="stylesheet">
   <?php echo $page_style ?? ''; ?>
