@@ -1,0 +1,67 @@
+{
+  "@context": "https://schema.org",
+  "@type": "EntertainmentBusiness",
+  "@id": "https://yafuso-yataimura.com/karaoke.php#momotaro",
+  "name": "カラオケワールド ももたろう",
+  "description": "屋台村「ちょうちん横丁」と同じ建物にあるカラオケ店。隣の屋台村の料理をルームへ持ち込みOK。平日20時までの来店で飲み放題1時間無料。ダーツマシン、キッズスペース、最大18名の個室あり。営業時間：火〜木・日 19:00〜翌2:00 / 金・土・祝前日 19:00〜翌3:00。定休日：毎週月曜日。",
+  "url": "https://yafuso-yataimura.com/karaoke.php",
+  "telephone": "+81-98-879-1055",
+  "address": {
+    "@type": "PostalAddress",
+    "postalCode": "901-2127",
+    "addressRegion": "沖縄県",
+    "addressLocality": "浦添市",
+    "streetAddress": "屋富祖3丁目33-6",
+    "addressCountry": "JP"
+  },
+  "containedInPlace": {
+    "@id": "https://yafuso-yataimura.com/#yataimura"
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Sunday"
+      ],
+      "opens": "19:00",
+      "closes": "02:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "19:00",
+      "closes": "03:00"
+    }
+  ],
+  "amenityFeature": [
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "キッズスペース",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "車いすで入店可",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "Wi-Fi",
+      "value": true
+    },
+    {
+      "@type": "LocationFeatureSpecification",
+      "name": "個室（最大18名）",
+      "value": true
+    }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/karaoke.momotaro/"
+  ]
+}

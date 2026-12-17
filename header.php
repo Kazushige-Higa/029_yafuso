@@ -165,6 +165,9 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
   <link href="<?php echo $img; ?>/favicon.webp" rel="shortcut icon" sizes="16x16">
   <link href="<?php echo $img; ?>/favicon.webp" rel="apple-touch-icon" sizes="192x192">
   <link href="<?php echo $img; ?>/favicon.webp" rel="shortcut icon" sizes="192x192">
+  <?php if (isset($page_schema)): ?>
+    <script type="application/ld+json"><?= json_encode($page_schema, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) ?></script>
+  <?php endif; ?>
 </head>
 
 <body id="top">
@@ -184,6 +187,7 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
                 <li><a href="<?= htmlspecialchars(yafuso_url('/about_yafuso.php'), ENT_QUOTES, 'UTF-8') ?>">屋富祖とは</a></li>
                 <li><a href="<?= htmlspecialchars(yafuso_url('/market_stalls.php'), ENT_QUOTES, 'UTF-8') ?>">屋台のご紹介</a></li>
                 <li><a href="<?= htmlspecialchars(yafuso_url('/karaoke.php'), ENT_QUOTES, 'UTF-8') ?>">カラオケワールド ももたろう</a></li>
+                <li><a href="<?= htmlspecialchars(yafuso_url('/faq.php'), ENT_QUOTES, 'UTF-8') ?>">よくある質問</a></li>
                 <li><a href="<?= htmlspecialchars(yafuso_url('/vendors.php'), ENT_QUOTES, 'UTF-8') ?>">出店をご検討の方へ</a></li>
               </ul>
             </nav>
@@ -210,6 +214,7 @@ header("Expires: Thu, 01 Jan 1970 00:00:00 GMT");
                     <a href="<?= htmlspecialchars(yafuso_url('/about_yafuso.php'), ENT_QUOTES, 'UTF-8') ?>">屋富祖とは</a>
                     <a href="<?= htmlspecialchars(yafuso_url('/market_stalls.php'), ENT_QUOTES, 'UTF-8') ?>">屋台のご紹介</a>
                     <a href="<?= htmlspecialchars(yafuso_url('/karaoke.php'), ENT_QUOTES, 'UTF-8') ?>">カラオケワールド ももたろう</a>
+                    <a href="<?= htmlspecialchars(yafuso_url('/faq.php'), ENT_QUOTES, 'UTF-8') ?>">よくある質問</a>
                     <a href="<?= htmlspecialchars(yafuso_url('/vendors.php'), ENT_QUOTES, 'UTF-8') ?>">出店をご検討の方へ</a>
                     <div class="yafuso_slide_nav_sns_029">
                       <p><i class="fa-brands fa-instagram" aria-hidden="true"></i>SNS・インスタグラム</p>

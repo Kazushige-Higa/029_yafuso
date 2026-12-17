@@ -1,0 +1,142 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BarOrPub",
+      "@id": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_okada",
+      "name": "大衆横丁 おか田",
+      "description": "大阪・西成スタイルのホルモン焼き。一番人気はもつ煮込み。せんべろ・飲み放題あり、テーブルチャージなし。",
+      "url": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_okada",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "901-2127",
+        "addressRegion": "沖縄県",
+        "addressLocality": "浦添市",
+        "streetAddress": "屋富祖3丁目33-6 やふそ屋台村 ちょうちん横丁内",
+        "addressCountry": "JP"
+      },
+      "containedInPlace": {
+        "@id": "https://yafuso-yataimura.com/#yataimura"
+      },
+      "servesCuisine": [
+        "ホルモン焼き",
+        "もつ煮込み"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "18:00",
+          "closes": "02:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/horumon_okada/"
+      ]
+    },
+    {
+      "@type": "BarOrPub",
+      "@id": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_tebachu",
+      "name": "手羽先居酒屋 てばちゅ〜",
+      "description": "こだわり調理の手羽先が名物の居酒屋。お一人様から女性まで気軽に入りやすい明るい雰囲気。営業時間：平日 18:00〜24:00、金土祝前日 18:00〜25:00。定休日：毎週月曜日。詳細は Instagram をご覧ください。",
+      "url": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_tebachu",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "901-2127",
+        "addressRegion": "沖縄県",
+        "addressLocality": "浦添市",
+        "streetAddress": "屋富祖3丁目33-6 やふそ屋台村 ちょうちん横丁内",
+        "addressCountry": "JP"
+      },
+      "containedInPlace": {
+        "@id": "https://yafuso-yataimura.com/#yataimura"
+      },
+      "servesCuisine": [
+        "手羽先"
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Sunday"
+          ],
+          "opens": "18:00",
+          "closes": "00:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "18:00",
+          "closes": "01:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/tebachu.tebasaki/",
+        "https://tebachu.com/"
+      ]
+    },
+    {
+      "@type": "Restaurant",
+      "@id": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_yafusoshoten",
+      "name": "大衆酒場 屋富祖商店",
+      "description": "海鮮をメインとした居酒屋。カツオの藁焼き、刺身盛り、握り寿司（1貫200円〜）、海鮮丼。飲み放題1,000円〜、宴会コース5,000円〜。定休日：毎週月曜日。営業時間はInstagramでご確認ください。",
+      "url": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_yafusoshoten",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "901-2127",
+        "addressRegion": "沖縄県",
+        "addressLocality": "浦添市",
+        "streetAddress": "屋富祖3丁目33-6 やふそ屋台村 ちょうちん横丁内",
+        "addressCountry": "JP"
+      },
+      "containedInPlace": {
+        "@id": "https://yafuso-yataimura.com/#yataimura"
+      },
+      "servesCuisine": [
+        "海鮮",
+        "寿司"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/yafusoshoten/"
+      ]
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_jbowl",
+      "name": "JBOWL 浦添店",
+      "description": "もったり食感のアサイーボウルと濃厚なグリークヨーグルトの専門店。夜でも楽しめる。ちょうちん横丁内7番エリア。営業時間はInstagramストーリーでご案内。定休日：毎週月曜日。",
+      "url": "https://yafuso-yataimura.com/market_stalls.php#market_stalls_jbowl",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "901-2127",
+        "addressRegion": "沖縄県",
+        "addressLocality": "浦添市",
+        "streetAddress": "屋富祖3丁目33-6 やふそ屋台村 ちょうちん横丁内7番エリア",
+        "addressCountry": "JP"
+      },
+      "containedInPlace": {
+        "@id": "https://yafuso-yataimura.com/#yataimura"
+      },
+      "servesCuisine": [
+        "アサイーボウル",
+        "グリークヨーグルト"
+      ],
+      "sameAs": [
+        "https://www.instagram.com/jbowl_urasoe/"
+      ]
+    }
+  ]
+}

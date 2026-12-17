@@ -1,9 +1,10 @@
 <?php
 require_once './common.php';
 
+$page_schema = json_decode(file_get_contents(__DIR__ . '/schema/market_stalls.json'), true, 512, JSON_THROW_ON_ERROR);
 $page_title = "屋台のご紹介";
 $page_meta_title = "屋台のご紹介｜やふそ屋台村 ちょうちん横丁";
-$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まるカラオケ、ホルモン、ラーメン、沖縄料理、手羽先、海鮮、餃子の各店舗をご紹介します。";
+$page_meta_description = "やふそ屋台村 ちょうちん横丁に集まる、ホルモン焼き、ラーメン、沖縄料理、手羽先、カラオケなどの各店舗をご紹介します。";
 $page_meta_image = $ogp_image;
 $page_style = "";
 $use_yafuso_layout = true;
@@ -20,14 +21,14 @@ HTML;
             <section>
                 <div class="yafuso_market_hero_029">
                     <div class="yafuso_market_hero_photo_029" aria-hidden="true">
-                        <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="やふそ屋台村ちょうちん横丁の屋台エリア" loading="eager" fetchpriority="high">
+                        <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="夜の灯りがともる、やふそ屋台村 ちょうちん横丁の入口" loading="eager" fetchpriority="high">
                     </div>
                     <div class="yafuso_single_029">
                         <div class="yafuso_market_hero_inner_029">
                             <p class="yafuso_market_kicker_029">MARKET STALLS</p>
                             <h2>屋台のご紹介</h2>
-                            <p class="yafuso_market_copy_029">個性あふれる屋台が、<br>あなたの一日を彩る</p>
-                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、海鮮、餃子、カラオケ。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
+                            <h1 class="yafuso_market_copy_029">個性あふれる屋台が、<br>あなたの一日を彩る</h1>
+                            <p class="yafuso_market_intro_029">ホルモン焼き、ラーメン、沖縄料理、手羽先、海鮮、餃子、カラオケなど。ジャンルも雰囲気も異なる店が一か所に集まっているから、「今日は何にしようか」と迷う楽しさがあります。</p>
                             <div class="yafuso_market_hero_actions_029">
                                 <a href="#market_stalls_list"><i class="fa-solid fa-store" aria-hidden="true"></i>店舗を見る</a>
                                 <a href="#market_stalls_scene"><i class="fa-solid fa-route" aria-hidden="true"></i>使い方を見る</a>
@@ -208,7 +209,7 @@ HTML;
                                 <img decoding="async" class="yafuso_market_sns_icon_029" src="<?php echo $img; ?>/sns_momotaro.webp" alt="ももたろうのSNSアイコン" loading="lazy">
                                 <h3>カラオケワールド<br class="sponly"> <span class="pink">ももたろう</span></h3>
                                 <p class="yafuso_market_lead_029">屋台村と隣接する、ここにしかない珍しいスタイルのカラオケ店。<br>
-                                屋台村の種類豊富な料理をカラオケルームから注文できます。</p>
+                                屋台村の種類豊富な料理をカラオケルームに持ち込めます。</p>
                                 <ul class="yafuso_market_point_list_029">
                                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>食べながら歌いながら、最高の時間を過ごせる</li>
                                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>会社の飲み会や家族でのお出かけにもぴったり</li>
@@ -220,7 +221,7 @@ HTML;
                                 <dl>
                                     <div>
                                         <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt>
-                                        <dd>19:00 〜 2:00</dd>
+                                        <dd>19:00 〜 2:00（金・土・祝前日は 3:00 まで）</dd>
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>
@@ -244,24 +245,24 @@ HTML;
                                 <div class="gallery_thumbnail yafuso_market_gallery_029" data-gallery-id="market_okada_gallery">
                                     <div class="main-gallery">
                                         <div class="main-slide cover">
-                                            <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_0.webp" alt="大衆横丁 おか田の写真01" class="active">
+                                            <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_0.webp" alt="大衆横丁 おか田の一番人気、もつ煮込み" class="active">
                                             <div class="overflow">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_1.webp" alt="大衆横丁 おか田の写真02">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_3.webp" alt="大衆横丁 おか田の写真03">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_4.webp" alt="大衆横丁 おか田の写真04">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_5.webp" alt="大衆横丁 おか田の写真05">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_6.webp" alt="大衆横丁 おか田の写真06">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_7.webp" alt="大衆横丁 おか田の写真07">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_8.webp" alt="大衆横丁 おか田の写真08">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_9.webp" alt="大衆横丁 おか田の写真09">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_10.webp" alt="大衆横丁 おか田の写真10">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_11.webp" alt="大衆横丁 おか田の写真11">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_12.webp" alt="大衆横丁 おか田の写真12">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_13.webp" alt="大衆横丁 おか田の写真13">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_14.webp" alt="大衆横丁 おか田の写真14">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_15.webp" alt="大衆横丁 おか田の写真15">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_16.webp" alt="大衆横丁 おか田の写真16">
-                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_17.webp" alt="大衆横丁 おか田の写真17">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_1.webp" alt="大衆横丁 おか田の宴会コース（2時間飲み放題付き）の案内">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_3.webp" alt="大衆横丁 おか田の料理のお品書き">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_4.webp" alt="大衆横丁 おか田の飲み物のお品書きとせんべろの案内">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_5.webp" alt="大衆横丁 おか田の冷たいみそピーマン">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_6.webp" alt="大衆横丁 おか田の焼きチキン南蛮（しば漬けタルタル）">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_7.webp" alt="大衆横丁 おか田のこぼれチーズ麻婆">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_8.webp" alt="大衆横丁 おか田のとろたく">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_9.webp" alt="大衆横丁 おか田のサバのディップ">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_10.webp" alt="大衆横丁 おか田の地鶏のたたき">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_11.webp" alt="大衆横丁 おか田の炙り〆サバ">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_12.webp" alt="大衆横丁 おか田の焼きとうもろこし">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_13.webp" alt="大衆横丁 おか田の地鶏のユッケ">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_14.webp" alt="大衆横丁 おか田のイカの塩焼き">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_15.webp" alt="大衆横丁 おか田の梅肉とまと">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_16.webp" alt="大衆横丁 おか田のイカのつぼ焼き">
+                                                <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_17.webp" alt="大衆横丁 おか田のマグロぶつ切り">
                                             </div>
                                             <div class="gallery-nav">
                                                 <button class="nav-button prev" type="button" aria-label="前の写真">&#10094;</button>
@@ -273,55 +274,55 @@ HTML;
                                             <div class='space_1 space_sp1'></div>
                                             <div class="thumbnail-gallery">
                                                 <div class="thumbnail active">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_0.webp" alt="大衆横丁 おか田の写真01のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_0.webp" alt="大衆横丁 おか田の一番人気、もつ煮込みのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_1.webp" alt="大衆横丁 おか田の写真02のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_1.webp" alt="大衆横丁 おか田の宴会コース（2時間飲み放題付き）の案内のサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_3.webp" alt="大衆横丁 おか田の写真03のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_3.webp" alt="大衆横丁 おか田の料理のお品書きのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_4.webp" alt="大衆横丁 おか田の写真04のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_4.webp" alt="大衆横丁 おか田の飲み物のお品書きとせんべろの案内のサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_5.webp" alt="大衆横丁 おか田の写真05のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_5.webp" alt="大衆横丁 おか田の冷たいみそピーマンのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_6.webp" alt="大衆横丁 おか田の写真06のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_6.webp" alt="大衆横丁 おか田の焼きチキン南蛮（しば漬けタルタル）のサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_7.webp" alt="大衆横丁 おか田の写真07のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_7.webp" alt="大衆横丁 おか田のこぼれチーズ麻婆のサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_8.webp" alt="大衆横丁 おか田の写真08のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_8.webp" alt="大衆横丁 おか田のとろたくのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_9.webp" alt="大衆横丁 おか田の写真09のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_9.webp" alt="大衆横丁 おか田のサバのディップのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_10.webp" alt="大衆横丁 おか田の写真10のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_10.webp" alt="大衆横丁 おか田の地鶏のたたきのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_11.webp" alt="大衆横丁 おか田の写真11のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_11.webp" alt="大衆横丁 おか田の炙り〆サバのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_12.webp" alt="大衆横丁 おか田の写真12のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_12.webp" alt="大衆横丁 おか田の焼きとうもろこしのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_13.webp" alt="大衆横丁 おか田の写真13のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_13.webp" alt="大衆横丁 おか田の地鶏のユッケのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_14.webp" alt="大衆横丁 おか田の写真14のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_14.webp" alt="大衆横丁 おか田のイカの塩焼きのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_15.webp" alt="大衆横丁 おか田の写真15のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_15.webp" alt="大衆横丁 おか田の梅肉とまとのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_16.webp" alt="大衆横丁 おか田の写真16のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_16.webp" alt="大衆横丁 おか田のイカのつぼ焼きのサムネイル">
                                                 </div>
                                                 <div class="thumbnail">
-                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_17.webp" alt="大衆横丁 おか田の写真17のサムネイル">
+                                                    <img decoding="async" loading="lazy" src="<?php echo $img; ?>/okada_17.webp" alt="大衆横丁 おか田のマグロぶつ切りのサムネイル">
                                                 </div>
                                             </div>
                                             <div class="thumbnail-nav">
@@ -628,7 +629,7 @@ HTML;
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>金土祝前日</dt>
-                                        <dd>18:00 〜 25:00</dd>
+                                        <dd>18:00 〜 25:00<br>詳細は Instagram をご覧ください</dd>
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>
@@ -706,6 +707,10 @@ HTML;
                                     <div>
                                         <dt><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i>宴会</dt>
                                         <dd>宴会コース 5,000円〜</dd>
+                                    </div>
+                                    <div>
+                                        <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt>
+                                        <dd>Instagram でご確認ください</dd>
                                     </div>
                                     <div>
                                         <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>

@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yafuso-yataimura.com/#website",
+      "url": "https://yafuso-yataimura.com/",
+      "name": "やふそ屋台村 ちょうちん横丁",
+      "inLanguage": "ja"
+    },
+    {
+      "@type": "FoodEstablishment",
+      "@id": "https://yafuso-yataimura.com/#yataimura",
+      "name": "やふそ屋台村 ちょうちん横丁",
+      "alternateName": [
+        "ちょうちん横丁",
+        "やふそ屋台村"
+      ],
+      "description": "浦添市屋富祖、国道58号沿いの屋内型屋台村。ホルモン焼き、ラーメン、沖縄料理、手羽先、カラオケなどが集まり、一人飲みやハシゴ酒、せんべろも楽しめます。無料駐車場100台以上。火〜日18:00〜深夜2:00。",
+      "url": "https://yafuso-yataimura.com/",
+      "image": "https://yafuso-yataimura.com/images/ogp_image.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "postalCode": "901-2127",
+        "addressRegion": "沖縄県",
+        "addressLocality": "浦添市",
+        "streetAddress": "屋富祖3丁目33-6",
+        "addressCountry": "JP"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 26.2524921,
+        "longitude": 127.705009
+      },
+      "hasMap": "https://maps.app.goo.gl/PPueDjRBqKaKAmZJ7",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "18:00",
+          "closes": "02:00"
+        }
+      ],
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "無料駐車場（100台以上）",
+          "value": true,
+          "description": "屋台村と同じ敷地内に、無料駐車場が100台以上あります。営業終了までご利用いただけます。お酒を飲まれた方は運転せず、運転代行・タクシーをお客様ご自身でお呼びください。"
+        }
+      ],
+      "publicAccess": true
+    }
+  ]
+}

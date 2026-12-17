@@ -102,21 +102,18 @@ $staticPages = [
     '/market_stalls.php' => 'market_stalls.php',
     '/karaoke.php' => 'karaoke.php',
     '/vendors.php' => 'vendors.php',
+    '/faq.php' => 'schema/faq.json',
 ];
 
 foreach ($staticPages as $urlPath => $filename) {
     yafuso_sitemap_add($urls, $urlPath, yafuso_sitemap_file_lastmod($filename));
 }
 
-// 一覧ページはmicroCMSの有効化・API応答に関係なく公開されている。
-yafuso_sitemap_add($urls, '/news/');
-yafuso_sitemap_add($urls, '/works/');
-
 $microcmsEnabled = (bool) ($microcms_enabled ?? false);
 $microcmsConfigured = trim((string) ($microcms_service_id ?? '')) !== ''
     && trim((string) ($microcms_api_key ?? '')) !== '';
 $runtimeStorageDir = yafuso_runtime_storage_dir();
-$sitemapCacheFile = $runtimeStorageDir !== '' ? $runtimeStorageDir . '/sitemap.xml' : '';
+$sitemapCacheFile = $runtimeStorageDir !== '' ? $runtimeStorageDir . '/sitemap-v2.xml' : '';
 $canCacheSitemap = $sitemapCacheFile !== '';
 $cmsFetchFailed = false;
 
@@ -141,7 +138,6 @@ if ($microcmsEnabled && $microcmsConfigured) {
     foreach ($contentTypes as $type => $endpoint) {
         $offset = 0;
         $limit = 100;
-        $latestTypeLastmod = null;
 
         do {
             $query = http_build_query(
@@ -181,7 +177,6 @@ if ($microcmsEnabled && $microcmsConfigured) {
                 $entryPath = ($type === 'works' ? '/works/' : '/news/') . rawurlencode($contentId);
 
                 yafuso_sitemap_add($urls, $entryPath, $lastmod);
-                $latestTypeLastmod = yafuso_sitemap_newer($latestTypeLastmod, $lastmod);
                 $latestCmsLastmod = yafuso_sitemap_newer($latestCmsLastmod, $lastmod);
             }
 
@@ -189,12 +184,6 @@ if ($microcmsEnabled && $microcmsConfigured) {
             $offset += $received;
             $totalCount = isset($response->totalCount) ? (int) $response->totalCount : $offset;
         } while ($received === $limit && $offset < $totalCount);
-
-        yafuso_sitemap_add(
-            $urls,
-            $type === 'works' ? '/works/' : '/news/',
-            $latestTypeLastmod
-        );
     }
 
     // トップページに新着を掲載する場合も最新記事の更新日を反映する

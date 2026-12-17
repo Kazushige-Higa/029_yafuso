@@ -60,14 +60,14 @@ HTML;
                         <div class="yafuso_vendors_hero_inner_029">
                             <p class="yafuso_vendors_kicker_029">TENANT RECRUIT</p>
                             <h2>出店をご検討の方へ</h2>
-                            <p class="yafuso_vendors_copy_029">出店したい意欲を、<br>この場所から形に。</p>
+                            <h1 class="yafuso_vendors_copy_029">出店したい意欲を、<br>この場所から形に。</h1>
                             <p class="yafuso_vendors_intro_029">初期費用を抑えながら、お店のファンを最短で<br>
                                 育てられる環境が、屋富祖のこの場所にはあります。</p>
                             <ul class="yafuso_vendors_hero_points_029" aria-label="出店しやすいポイント">
                                 <li><i class="fa-solid fa-yen-sign" aria-hidden="true"></i>初期費用少なめ</li>
                                 <li><i class="fa-solid fa-seedling" aria-hidden="true"></i>スタートアップにも◎</li>
                                 <li><i class="fa-solid fa-route" aria-hidden="true"></i>58号線沿い・好立地</li>
-                                <li><i class="fa-solid fa-square-parking" aria-hidden="true"></i>駐車場100台完備</li>
+                                <li><i class="fa-solid fa-square-parking" aria-hidden="true"></i>無料駐車場100台以上</li>
                             </ul>
                             <div class="yafuso_vendors_hero_actions_029">
                                 <a href="#vendors_rooms"><i class="fa-solid fa-store" aria-hidden="true"></i>今すぐ物件をチェック</a>
@@ -115,10 +115,10 @@ HTML;
                                     開業直後から認知されやすい環境です。</p>
                             </article>
                             <article>
-                                <figure><img decoding="async" src="<?php echo $img; ?>/parking.webp" alt="駐車場100台完備の駐車場" loading="lazy"></figure>
-                                <h3>駐車場100台完備</h3>
-                                <p>国道58号沿いという好立地に加え、お客様専用駐車場を100台完備。<br>
-                                    店主様・従業員の方も1〜2台無料で駐車可能。お客様がお車でお越しになっても安心です。</p>
+                                <figure><img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="鳥居と「ちょうちん横丁」の看板がある、やふそ屋台村の入口" loading="lazy"></figure>
+                                <h3>無料駐車場100台以上</h3>
+                                <p>国道58号沿いという好立地に加え、同じ敷地内に無料駐車場を100台以上完備（営業終了までご利用いただけます）。<br>
+                                    店主様・従業員の方も1台無料で駐車可能。お客様がお車でお越しになっても安心です。</p>
                             </article>
                             <article>
                                 <figure><img decoding="async" src="<?php echo $img; ?>/concept_scene.webp" alt="屋内型で営業しやすい横丁空間" loading="lazy"></figure>
@@ -225,7 +225,7 @@ HTML;
                                         </div>
                                         <div>
                                             <dt>備考</dt>
-                                            <dd>家賃・共益費は消費税込み。毎月別途光熱費あり。店主様・従業員の方向け駐車場1〜2台無料</dd>
+                                            <dd>家賃・共益費は消費税込み。毎月別途光熱費あり。店主様・従業員の方向け駐車場1台無料</dd>
                                         </div>
                                     </dl>
                                     <a href="https://www.e-uchina.net/bukken/jigyo/c-7389-3221116-0416/panorama.html?i=0" target="_blank" rel="noopener noreferrer">パノラマ内覧を見る</a>
@@ -251,8 +251,8 @@ HTML;
                                     <li>男女別トイレ・インターネット対応</li>
                                     <li>三層シンク・コンロ（プロパンガス）・給湯設備あり</li>
                                     <li>厨房設備・敷地内ゴミ置き場・看板取付スペースあり</li>
-                                    <li>お客様専用駐車場多数あり</li>
-                                    <li>店主様・従業員の方向け駐車場1〜2台無料</li>
+                                    <li>無料駐車場100台以上</li>
+                                    <li>店主様・従業員の方向け駐車場1台無料</li>
                                 </ul>
                             </div>
                             <div class="yafuso_vendors_condition_card_029">

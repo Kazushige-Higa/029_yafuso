@@ -5,6 +5,12 @@ if (!preg_match('/^\d{4}-\d{2}$/', $archive_month)) {
   $archive_month = '';
 }
 
+// 旧一覧の直接アクセスも終了。月別アーカイブは維持する。
+if ($archive_month === '') {
+  http_response_code(410);
+  exit;
+}
+
 if ($requested_list_type === 'blog' || $requested_list_type === 'works' || $requested_list_type === 'all') {
   $list_type = $requested_list_type;
 } elseif ($archive_month !== '') {

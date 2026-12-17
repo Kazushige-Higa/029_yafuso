@@ -1,9 +1,10 @@
 <?php
 require_once './common.php';
 
+$page_schema = json_decode(file_get_contents(__DIR__ . '/schema/index.json'), true, 512, JSON_THROW_ON_ERROR);
 $page_title = "やふそ屋台村 ちょうちん横丁";
 $page_meta_title = "やふそ屋台村 ちょうちん横丁｜浦添・屋富祖の屋内型屋台村";
-$page_meta_description = "浦添市屋富祖にある屋内型屋台村「ちょうちん横丁」。屋富祖のディープな街時間の中で、飲む・食べる・歌う・遊ぶを楽しめるにぎわいの空間です。";
+$page_meta_description = $page_schema['@graph'][1]['description'];
 $page_meta_image = $ogp_image;
 $page_style = "";
 $use_yafuso_layout = true;
@@ -16,8 +17,8 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
         <div id="yafuso_top" class="yafuso_hero_029">
             <div class="yafuso_hero_photo_029 slider_fullslider_wrap" aria-hidden="true">
                 <ul class="slider_fullslider yafuso_hero_slider_029">
-                    <li class="slide active"><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="カラオケを楽しむグループ" loading="eager" fetchpriority="high"></li>
-                    <li class="slide"><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="カラオケと一緒に楽しめるドリンク" loading="lazy"></li>
+                    <li class="slide active"><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="ちょうちんが並ぶ屋台村で、食事とお酒を楽しむお客様" loading="eager" fetchpriority="high"></li>
+                    <li class="slide"><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="ちょうちんが並ぶ横丁で乾杯して楽しむお客様" loading="lazy"></li>
                     <li class="slide"><img decoding="async" src="<?php echo $img; ?>/tokunobu_2.webp" alt="屋台ラーメンとくのぶの料理イメージ" loading="lazy"></li>
                     <li class="slide"><img decoding="async" src="<?php echo $img; ?>/tebachu_1.webp" alt="屋台村で楽しめる手羽先料理" loading="lazy"></li>
                     <li class="slide"><img decoding="async" src="<?php echo $img; ?>/karaoke_generated_party.webp" alt="にぎやかで心地よい時間は、ここにある！" loading="lazy"></li>
@@ -131,19 +132,19 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                 <div class="gallery_slider contain set4 right yafuso_top_gallery_slider_029">
                     <ul>
                         <li><img decoding="async" src="<?php echo $img; ?>/karaoke_momotaro16.webp" alt="カラオケワールドももたろうイメージ" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/01.webp" alt="やふそ屋台村ちょうちん横丁の写真01" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/01.webp" alt="屋台村の中で開かれたライブを楽しむお客様" loading="lazy"></li>
                         <li><img decoding="async" src="<?php echo $img; ?>/karaoke_generated_party.webp" alt="カラオケワールドももたろうイメージ02" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/02.webp" alt="やふそ屋台村ちょうちん横丁の写真02" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="やふそ屋台村ちょうちん横丁の写真03" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="やふそ屋台村ちょうちん横丁の入口写真" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/02.webp" alt="鳥居と「ちょうちん横丁」の看板がある、やふそ屋台村の入口（浦添市屋富祖・国道58号沿い）" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="ちょうちんが並ぶ屋台村で、食事とお酒を楽しむお客様" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="ちょうちんが並ぶ横丁で乾杯して楽しむお客様" loading="lazy"></li>
                     </ul>
                     <ul aria-hidden="true">
                         <li><img decoding="async" src="<?php echo $img; ?>/karaoke_momotaro16.webp" alt="カラオケワールドももたろうイメージ" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/01.webp" alt="やふそ屋台村ちょうちん横丁の写真01" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/01.webp" alt="屋台村の中で開かれたライブを楽しむお客様" loading="lazy"></li>
                         <li><img decoding="async" src="<?php echo $img; ?>/karaoke_generated_party.webp" alt="カラオケワールドももたろうイメージ02" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/02.webp" alt="やふそ屋台村ちょうちん横丁の写真02" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="やふそ屋台村ちょうちん横丁の写真03" loading="lazy"></li>
-                        <li><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="やふそ屋台村ちょうちん横丁の入口写真" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/02.webp" alt="鳥居と「ちょうちん横丁」の看板がある、やふそ屋台村の入口（浦添市屋富祖・国道58号沿い）" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/03.webp" alt="ちょうちんが並ぶ屋台村で、食事とお酒を楽しむお客様" loading="lazy"></li>
+                        <li><img decoding="async" src="<?php echo $img; ?>/06.webp" alt="ちょうちんが並ぶ横丁で乾杯して楽しむお客様" loading="lazy"></li>
                     </ul>
                 </div>
             </div>
@@ -166,14 +167,14 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                                 <span class="pink">ももたろう</span>
                             </h3>
                             <p class="yafuso_shop_lead_029">屋台村に隣接するカラオケ店♪<br>
-                                お部屋からお電話で屋台のお料理を注文できる！</p>
+                                屋台のお料理を持ち込み可能！</p>
                             <p class="yafuso_shop_campaign_029 blinking tcenter_sp">平日20時までのご来店で<br class="sponly">飲み放題1時間無料！</p>
                             <ul class="yafuso_shop_points_029">
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>ダーツマシンあり</li>
                                 <li><i class="fa-regular fa-circle-check" aria-hidden="true"></i>予約 098-879-1055</li>
                             </ul>
                             <div class="yafuso_shop_meta_029">
-                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>19:00 - 2:00</span>
+                                <span><i class="fa-regular fa-clock" aria-hidden="true"></i>19:00 - 2:00（金・土・祝前日は 3:00 まで）</span>
                                 <span><i class="fa-regular fa-calendar" aria-hidden="true"></i>毎週月曜日</span>
                                 <a href="https://www.instagram.com/karaoke.momotaro/" target="_blank" rel="noopener noreferrer">
                                     <i class="fa-brands fa-instagram" aria-hidden="true"></i>@karaoke.momotaro
@@ -414,7 +415,7 @@ $page_script = '<script src="js/slider_fullslider.js" defer></script><script src
                         </figure>
                         <div>
                             <h3><span>03</span>カラオケ × 屋台村</h3>
-                            <p>個室で歌いながら、屋台から本格フードとお酒を届けてもらえる特別体験。</p>
+                            <p>個室で歌いながら、屋台の本格フードを持ち込んで楽しめる特別体験。</p>
                         </div>
                     </li>
                     <li>

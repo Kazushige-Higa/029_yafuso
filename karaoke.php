@@ -1,6 +1,7 @@
 <?php
 require_once './common.php';
 
+$page_schema = json_decode(file_get_contents(__DIR__ . '/schema/karaoke.json'), true, 512, JSON_THROW_ON_ERROR);
 $page_title = "カラオケワールド ももたろう";
 $page_meta_title = "カラオケワールド ももたろう｜やふそ屋台村 ちょうちん横丁";
 $page_meta_description = "屋台村に隣接するカラオケワールド ももたろう。飲み放題、屋台料理の持ち込み、大人数個室、ダーツも楽しめるカラオケ店です。";
@@ -84,7 +85,7 @@ HTML;
                     <div class="yafuso_single_029">
                         <div class="yafuso_karaoke_hero_inner_029">
                             <p class="yafuso_karaoke_kicker_029 act blur">KARAOKE WORLD MOMOTARO</p>
-                            <h2 class="act blur delay_1">カラオケワールド<br>ももたろう</h2>
+                            <h1 class="act blur delay_1">カラオケワールド <br>ももたろう</h1>
                             <p class="yafuso_karaoke_copy_029 act inup delay_2">飲んで、歌って、食べて。<br>全部ここで叶う。</p>
                             <p class="yafuso_karaoke_intro_029 act inup delay_3">屋台村「ちょうちん横丁」と同じ建物にある、ここにしかないスタイルのカラオケ店。隣の屋台村から本格フードをルームに持ち込みながら歌える、ももたろうだけの体験です。</p>
                             <div class="yafuso_karaoke_hero_actions_029 act inup delay_4">
@@ -406,7 +407,7 @@ HTML;
                                     </div>
                                     <div>
                                         <dt>禁煙・喫煙</dt>
-                                        <dd>店内全面禁煙（店外に喫煙スペースあり）</dd>
+                                        <dd>建物内に喫煙スペースがあります。</dd>
                                     </div>
                                     <div>
                                         <dt>バリアフリー</dt>

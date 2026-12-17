@@ -22,7 +22,7 @@ $use_yafuso_layout = true;
                     <div class="yafuso_lower_hero_inner_029">
                         <p class="yafuso_lower_kicker_029">CONCEPT</p>
                         <h2>コンセプト</h2>
-                        <p class="yafuso_lower_copy_029">昭和レトロと多彩な味が交差する、<br>屋富祖の新しい心地よさ。</p>
+                        <h1 class="yafuso_lower_copy_029">昭和レトロと多彩な味が交差する、<br>屋富祖の新しい心地よさ。</h1>
                         <p class="yafuso_lower_intro_029 h_m5">浦添市・屋富祖、国道58号沿いのにぎわいの中に生まれた屋内型屋台村「ちょうちん横丁」。一歩足を踏み入れると、ちょうちんの優しい灯りと、どこか懐かしく温かな空気が迎えてくれます。</p>
                         <p class="yafuso_lower_intro_029">ひとりでほっと一息つきたいときも、仲間と賑やかに過ごしたいときも。お気に入りの一皿やお酒、ハシゴして楽しむカラオケまで、その日の気分に寄り添う多彩な味と人柄がここにあります。<br>
                             今日という一日に、晴れやかな余韻を。</p>
@@ -70,7 +70,7 @@ $use_yafuso_layout = true;
                             <div class="yafuso_lower_variety_text_029">
                                 <span class="yafuso_lower_lantern_icon_029" aria-hidden="true">味</span>
                                 <h3>多彩な屋台を巡る、<br>あれこれ選べる贅沢</h3>
-                                <p>肉料理、多様な肴、ラーメン、大阪名物ホルモン焼き、手羽先、そしてカラオケ。<br>
+                                <p>肉料理、多様な肴、ラーメン、大阪名物ホルモン焼き、手羽先、カラオケなど。<br>
                                     それぞれが独自の「味と人柄」を持ちながら、ひとつの屋根の下で、まるで小さな街のような賑わいをつくっています。</p>
                                 <ul>
                                     <li class="red"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>気分に合わせて、食べたいジャンルを選べる</li>
@@ -89,7 +89,7 @@ $use_yafuso_layout = true;
             <section>
                 <div class="yafuso_lower_quote_029">
                     <div class="yafuso_lower_quote_bg_029" aria-hidden="true">
-                        <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="提灯が灯るやふそ屋台村ちょうちん横丁の店内風景" loading="lazy">
+                        <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="夜の灯りがともる、やふそ屋台村 ちょうちん横丁の入口" loading="lazy">
                     </div>
                     <div class="yafuso_single_029">
                         <div class="yafuso_lower_quote_inner_029">
@@ -149,17 +149,17 @@ $use_yafuso_layout = true;
                         <div class="yafuso_lower_parking_grid_029">
                             <div class="yafuso_lower_parking_text_029">
                                 <span class="yafuso_lower_lantern_icon_029" aria-hidden="true">車</span>
-                                <h3>駐車場100台完備で、<br>アクセスも安心</h3>
-                                <p>国道58号沿いながら、非常に広い駐車場を完備。<br>
+                                <h3>無料駐車場100台以上で、<br>アクセスも安心</h3>
+                                <p>国道58号沿いながら、屋台村と同じ敷地内に無料駐車場を完備。<br>
                                     浦添・屋富祖エリアで、車での来訪もしやすい好条件がそろっています。</p>
                                 <ul>
                                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>国道58号沿いの分かりやすい立地</li>
-                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>100台規模の駐車場で集合しやすい</li>
+                                    <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>無料駐車場100台以上で集合しやすい</li>
                                     <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>飲酒時は代行・タクシーをご利用ください</li>
                                 </ul>
                             </div>
                             <figure class="yafuso_lower_parking_visual_029">
-                                <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="駐車場100台完備でアクセスしやすい駐車場" loading="lazy">
+                                <img decoding="async" src="<?php echo $img; ?>/hero_scene.webp" alt="鳥居と「ちょうちん横丁」の看板がある、やふそ屋台村の入口" loading="lazy">
                             </figure>
                         </div>
                     </div>

@@ -13,8 +13,8 @@ $page_title_eng = ($entry_type === 'works') ? "Portfolio" : "News";
 // Get article ID from URL parameter
 $eid = isset($_GET["eid"]) ? trim($_GET["eid"]) : '';
 $entry_endpoint = ($entry_type === 'works') ? "/works" : "/blog";
-$list_back_link = yafuso_url(($entry_type === 'works') ? '/works/' : '/news/');
-$list_back_text = ($entry_type === 'works') ? "制作実績一覧へ戻る" : "記事一覧へ戻る";
+$list_back_link = yafuso_url('/');
+$list_back_text = "トップページへ戻る";
 $related_heading = ($entry_type === 'works') ? "関連制作実績" : "関連記事";
 $post = !empty($eid) ? microcms_get($entry_endpoint . "/" . rawurlencode($eid)) : null;
 ?>

@@ -16,11 +16,11 @@
                                 </div>
                                 <div>
                                     <dt><i class="fa-solid fa-building" aria-hidden="true"></i>目印</dt>
-                                    <dd>パチンコ店・マルシンV1横</dd>
+                                    <dd>「マルシンV1」の大きな看板が目印</dd>
                                 </div>
                                 <div>
                                     <dt><i class="fa-regular fa-clock" aria-hidden="true"></i>営業時間</dt>
-                                    <dd>火〜日 18:00〜2:00</dd>
+                                    <dd>火〜日 18:00〜2:00（店により異なります）</dd>
                                 </div>
                                 <div>
                                     <dt><i class="fa-regular fa-calendar" aria-hidden="true"></i>定休日</dt>
@@ -28,11 +28,11 @@
                                 </div>
                                 <div>
                                     <dt><i class="fa-solid fa-phone" aria-hidden="true"></i>お問い合わせ</dt>
-                                    <dd>屋台村全体に関するご質問　098-877-2390<br>
-                                        各店舗に関する個別のご質問は、店舗紹介欄に記載の連絡先・SNSより各施設に直接お問い合わせください。
+                                    <dd>お問い合わせは各店へお願いします。各店の連絡先・SNSは「<a class="yafuso_info_link" href="<?= htmlspecialchars(yafuso_url('/market_stalls.php'), ENT_QUOTES, 'UTF-8') ?>">屋台のご紹介</a>」のページをご覧ください。<br>
+                                        <a class="yafuso_info_link" href="<?= htmlspecialchars(yafuso_url('/faq.php'), ENT_QUOTES, 'UTF-8') ?>">よくある質問はこちら</a>
                                         <div class="yafuso_access_notice_029">
-                                            <h3><i class="fa-solid fa-car" aria-hidden="true"></i>駐車場100台完備</h3>
-                                            <p>屋台村すぐそばに駐車場100台完備。</p>
+                                            <h3><i class="fa-solid fa-car" aria-hidden="true"></i>無料駐車場100台以上</h3>
+                                            <p>屋台村と同じ敷地内に、無料駐車場が100台以上あります。営業終了までご利用いただけます。</p>
                                             <div class="yafuso_drunk_driving_notice_029">
                                                 <img decoding="async" src="<?php echo $img; ?>/stop_icon.webp" alt="飲酒運転禁止" loading="lazy">
                                                 <div>

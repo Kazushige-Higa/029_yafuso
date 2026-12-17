@@ -139,7 +139,7 @@
   position: relative;
   display: block;
   padding: 10px 0;
-  font-size: clamp(15px, 1.25vw, 20px);
+  font-size: clamp(14px, 1.25vw, 20px);
   font-weight: 900;
   line-height: 1.28;
   white-space: nowrap;
@@ -4392,7 +4392,7 @@
   padding: 150px 0 70px;
   text-align: center;
 
-  h2 {
+  h1 {
     color: var(--yafuso_pink);
     font-family: "RocknRoll One", "Noto Sans JP", sans-serif;
     font-size: 66px;
@@ -5398,13 +5398,14 @@
   }
 }
 
+.yafuso_karaoke_029 h1,
 .yafuso_karaoke_029 h2,
 .yafuso_karaoke_029 h3 {
   color: var(--yafuso_pink_deep);
   text-align: center;
 }
 
-.yafuso_karaoke_hero_inner_029 h2 {
+.yafuso_karaoke_hero_inner_029 h1 {
   color: var(--yafuso_pink);
 }
 
@@ -5469,7 +5470,7 @@
   .yafuso_karaoke_hero_inner_029 {
     padding-right: 0;
 
-    h2 {
+    h1 {
       font-size: 54px;
     }
   }
@@ -5528,7 +5529,7 @@
     min-height: auto;
     padding: 54px 0 26px;
 
-    h2 {
+    h1 {
       font-size: 39px;
     }
   }
@@ -5824,4 +5825,95 @@
   .yafuso_karaoke_hero_badge_029 {
     margin-top: 0;
   }
+}
+
+.yafuso_page_029 a.yafuso_info_link {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  font-weight: 900;
+}
+
+.yafuso_faq_029 {
+  width: min(92%, 900px);
+  margin: 0 auto;
+  padding: clamp(110px, 11vw, 160px) 0 80px;
+  font-size: clamp(16px, 1.35vw, 19px);
+  line-height: 1.9;
+}
+
+.yafuso_faq_029 h1,
+.yafuso_faq_029 h2 {
+  font-family: "RocknRoll One", sans-serif;
+  color: var(--yafuso_red_dark);
+  line-height: 1.4;
+}
+
+.yafuso_faq_029 h1 {
+  font-size: clamp(34px, 5vw, 60px);
+  text-align: center;
+}
+
+.yafuso_faq_029 > p {
+  margin-top: 1em;
+  text-align: center;
+  font-size: 0.9em;
+}
+
+.yafuso_faq_029 h2 {
+  margin: 1.7em 0 0.6em;
+  font-size: clamp(23px, 2vw, 30px);
+}
+
+.yafuso_faq_029 details {
+  margin-bottom: 12px;
+  border: 2px solid var(--yafuso_line);
+  border-radius: 16px;
+  background: #fffdf4;
+}
+
+.yafuso_faq_029 summary,
+.yafuso_faq_029 details p {
+  display: grid;
+  grid-template-columns: 1.5em 1fr auto;
+  gap: 0.6em;
+  padding: 1em clamp(12px, 2vw, 26px);
+}
+
+.yafuso_faq_029 summary {
+  cursor: pointer;
+  list-style: none;
+  font-weight: 900;
+  line-height: 1.6;
+  align-items: center;
+}
+
+.yafuso_faq_029 summary::-webkit-details-marker {
+  display: none;
+}
+
+.yafuso_faq_029 summary::before,
+.yafuso_faq_029 summary::after {
+  color: var(--yafuso_red_dark);
+  font: bold 1.35em/1 Arial, sans-serif;
+  content: "Q";
+}
+
+.yafuso_faq_029 summary::after {
+  content: "+";
+}
+
+.yafuso_faq_029 details[open] summary::after {
+  content: "−";
+}
+
+.yafuso_faq_029 details p {
+  display: block;
+  border-top: 1px dashed var(--yafuso_line);
+}
+
+.yafuso_faq_029 details p::before {
+  content: "A";
+  margin-right: 0.7em;
+  font: bold 1.3em/1 Arial, sans-serif;
+  color: var(--yafuso_red_dark);
 }
