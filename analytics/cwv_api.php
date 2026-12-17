@@ -35,7 +35,7 @@ if (
 $siteUrl = rtrim($siteUrl, '/');
 $TARGETS = [
     ['url' => $siteUrl . '/',                   'label' => 'トップページ'],
-    ['url' => $siteUrl . '/karaoke.php',        'label' => 'カラオケ大会'],
+    ['url' => $siteUrl . '/karaoke.php',        'label' => 'カラオケ'],
     ['url' => $siteUrl . '/vendors.php',        'label' => '出店者募集'],
 ];
 $STRATEGY    = 'mobile';   // 'mobile' または 'desktop'（Googleの評価はモバイル基準）

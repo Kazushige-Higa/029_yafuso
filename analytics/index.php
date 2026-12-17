@@ -30,9 +30,9 @@ body {
 
 /* ── Header ── */
 .dashboard-header {
-  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  background: #202d40; border-left: 6px solid #ffc629;
   color: #fff; padding: 20px 28px 24px; border-radius: 16px;
-  margin-bottom: 24px; box-shadow: 0 10px 30px rgba(79,70,229,.2);
+  margin-bottom: 24px; box-shadow: 0 6px 16px #1e293b12;
 }
 .dashboard-topbar {
   display: flex; justify-content: space-between; align-items: center;
@@ -41,10 +41,10 @@ body {
 .header-logo img { height: 36px; width: auto; display: block; }
 .top-btn {
   padding: 7px 18px; border-radius: 999px; background: #fff;
-  color: #4f46e5; text-decoration: none; font-size: 13px; font-weight: 700;
-  border: 2px solid #4f46e5; white-space: nowrap; transition: background .2s, color .2s;
+  color: #155e88; text-decoration: none; font-size: 13px; font-weight: 700;
+  border: 2px solid #155e88; white-space: nowrap; transition: background .2s, color .2s;
 }
-.top-btn:hover { background: #4f46e5; color: #fff; }
+.top-btn:hover { background: #155e88; color: #fff; }
 .dashboard-header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
 .header-meta { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; opacity: .9; }
 .header-actions { margin-top: 14px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -60,7 +60,7 @@ body {
   background: #fff; padding: 22px; border-radius: 12px;
   box-shadow: 0 1px 3px rgba(0,0,0,.06); border-top: 3px solid transparent;
 }
-.kpi-card.pv     { border-top-color: #4f46e5; }
+.kpi-card.pv     { border-top-color: #155e88; }
 .kpi-card.users  { border-top-color: #06b6d4; }
 .kpi-card.cvr    { border-top-color: #10b981; }
 .kpi-card.time   { border-top-color: #f59e0b; }
@@ -90,7 +90,7 @@ body {
   display: flex; align-items: center; gap: 8px; margin-bottom: 0;
 }
 .panel h2::before {
-  content: ""; width: 3px; height: 14px; background: #4f46e5; border-radius: 2px; flex-shrink: 0;
+  content: ""; width: 3px; height: 14px; background: #155e88; border-radius: 2px; flex-shrink: 0;
 }
 .chart-wrap { position: relative; height: 260px; }
 .chart-wrap.sm { height: 200px; }
@@ -107,7 +107,7 @@ body {
   padding: 4px 12px; border-radius: 999px; background: #f1f5f9;
   color: #64748b; border: none; font-size: 12px; cursor: pointer; font-weight: 500;
 }
-.tab-btn.active { background: #4f46e5; color: #fff; }
+.tab-btn.active { background: #155e88; color: #fff; }
 
 /* ── Source list ── */
 .source-list { margin-top: 12px; display: flex; flex-direction: column; gap: 7px; }
@@ -138,7 +138,7 @@ tr:hover td { background: #f8fafc; }
 .region-list { display: flex; flex-direction: column; gap: 9px; }
 .region-item { display: grid; grid-template-columns: 80px 1fr 50px; align-items: center; gap: 10px; font-size: 13px; }
 .region-bar-bg { background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden; }
-.region-bar { background: linear-gradient(90deg, #4f46e5, #7c3aed); height: 100%; border-radius: 4px; }
+.region-bar { background: linear-gradient(90deg, #155e88, #7c3aed); height: 100%; border-radius: 4px; }
 .region-count { text-align: right; color: #64748b; font-variant-numeric: tabular-nums; }
 
 /* ── Event list ── */
@@ -173,7 +173,7 @@ tr:hover td { background: #f8fafc; }
 .heat-total { font-size: 13px; color: #64748b; }
 .heat-total strong { font-size: 22px; font-weight: 700; color: #0f172a; margin-right: 2px; }
 .heat-avg { font-size: 13px; color: #64748b; }
-.heat-avg strong { font-size: 22px; font-weight: 700; color: #4f46e5; margin-right: 2px; }
+.heat-avg strong { font-size: 22px; font-weight: 700; color: #155e88; margin-right: 2px; }
 
 .heat-dist { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; margin-bottom: 18px; }
 .heat-tier-card { border-radius: 10px; padding: 14px 16px; text-align: center; }
@@ -196,7 +196,7 @@ tr:hover td { background: #f8fafc; }
 .hot-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
 .hot-chip  { display: inline-block; font-size: 10px; font-weight: 600; line-height: 1.4;
              padding: 1px 7px; border-radius: 999px; background: #e2e8f0; color: #475569; white-space: nowrap; }
-.hot-chip.src  { background: #eef2ff; color: #4f46e5; }
+.hot-chip.src  { background: #eef2ff; color: #155e88; }
 .hot-chip.geo  { background: #ecfeff; color: #0891b2; }
 .hot-chip.act  { background: #f0fdf4; color: #15803d; }
 .hot-chip.time { background: #fff7ed; color: #c2410c; }
@@ -259,6 +259,33 @@ tr:hover td { background: #f8fafc; }
   .funnel-users { font-size: 14px; }
   .funnel-drop-info { flex-direction: column; gap: 2px; }
 }
+.reports { display:flex; flex-wrap:wrap; gap:6px; border-bottom:1px solid #cbd5e1; margin-bottom:20px; }
+.reports button { padding:12px 18px; background:transparent; border:0; border-bottom:3px solid transparent; color:#475569; font:inherit; font-size:15px; font-weight:700; cursor:pointer; }
+.reports button:hover { background:#fff; }
+.reports [aria-pressed=true] { color:#155e88; border-bottom-color:currentColor; background:white; }
+.kpi-help { margin:-6px 0 16px; color:#475569; font-size:13px; }
+.period { font-size:17px; margin-bottom:12px; }
+.period small { color:#52647b; font-weight:400; margin-left:8px; }
+#reportStatus:not(:empty) { padding:12px; background:#fff6d7; margin-bottom:16px; }
+.insights:not([hidden]) { display:flex; margin-bottom:20px; padding:18px 0; background:#e0edf4; border-radius:12px; }
+.insights div { flex:1; padding:0 22px; font-size:13px; color:#41566d; overflow-wrap:anywhere; }
+.insights div + div { border-left:1px solid #bdcfde; }
+.insights strong { display:block; margin:4px 0; color:#15293b; font-size:17px; }
+#keyword { padding:9px; border:1px solid #9caec2; border-radius:6px; font:inherit; max-width:100%; }
+#queryNote { margin-top:8px; font-size:14px; }
+.panel { min-width:0; }
+.table-scroll { overflow-x:auto; }
+@media (max-width:680px) {
+  .reports button { padding:9px; font-size:13px; }
+  .kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin-bottom:12px; }
+  .kpi-card { padding:12px; }
+  .kpi-value { font-size:21px; overflow-wrap:anywhere; }
+  .header-meta { gap:4px; flex-direction:column; }
+  .insights:not([hidden]) { display:block; padding:4px 16px; }
+  .insights div { padding:10px 0; }
+  .insights div + div { border-left:0; border-top:1px solid #bdcfde; }
+  .insights strong { font-size:15px; }
+}
 </style>
 </head>
 <body>
@@ -285,30 +312,42 @@ tr:hover td { background: #f8fafc; }
   </div>
 </div>
 
+<nav class="reports" aria-label="レポート切り替え">
+  <button type="button" aria-controls="overview" aria-pressed="true">概要</button>
+  <button type="button" aria-controls="audience" aria-pressed="false">地域・訪問者</button>
+  <button type="button" aria-controls="behavior" aria-pressed="false">サイト内の行動</button>
+  <button type="button" aria-controls="search" aria-pressed="false">Google検索</button>
+  <button type="button" aria-controls="speed" aria-pressed="false">表示速度</button>
+</nav>
+<p id="reportStatus" role="status">データを取得しています。</p>
+<section id="overview" aria-label="概要">
+<h2 class="period">昨日までの30日間 <small>直前の30日間と比較</small></h2>
 <!-- ── KPI Cards ── -->
 <div class="kpi-grid">
   <div class="kpi-card pv">
-    <div class="kpi-label">ページビュー (PV)</div>
+    <div class="kpi-label">ページの閲覧数（回）</div>
     <div class="kpi-value" id="kpiPv">–</div>
     <div class="kpi-change" id="kpiPvChange"></div>
   </div>
   <div class="kpi-card users">
-    <div class="kpi-label">ユーザー数 (UU)</div>
+    <div class="kpi-label">訪問者数（人）</div>
     <div class="kpi-value" id="kpiUsers">–</div>
     <div class="kpi-change" id="kpiUsersChange"></div>
   </div>
   <div class="kpi-card cvr">
-    <div class="kpi-label">コンバージョン率</div>
+    <div class="kpi-label">フォーム送信率</div>
     <div class="kpi-value" id="kpiCvr">–</div>
     <div class="kpi-change" id="kpiCvrChange"></div>
   </div>
   <div class="kpi-card time">
-    <div class="kpi-label">平均エンゲージメント時間</div>
+    <div class="kpi-label">平均訪問時間</div>
     <div class="kpi-value" id="kpiEng">–</div>
     <div class="kpi-change" id="kpiEngChange"></div>
   </div>
 </div>
 
+<p class="kpi-help">フォーム送信率は、訪問100回あたりのフォーム送信件数です。</p>
+<div class="insights" id="insights" hidden></div>
 <!-- ── PV推移 + 流入元 ── -->
 <div class="grid-2">
   <div class="panel">
@@ -327,6 +366,45 @@ tr:hover td { background: #f8fafc; }
     <div class="chart-wrap sm"><canvas id="sourceChart"></canvas></div>
     <div class="source-list" id="sourceList"></div>
   </div>
+</div>
+
+<!-- ── ページ別パフォーマンス ── -->
+<div class="panel mb16">
+  <div class="panel-head"><h2>よく見られたページ（上位10件）</h2></div>
+  <div class="table-scroll">
+  <table>
+    <thead>
+      <tr>
+        <th style="width:28px"></th>
+        <th>ページ</th>
+        <th style="text-align:right;width:60px">PV</th>
+        <th style="width:140px">エンゲージメント率</th>
+        <th style="width:120px">直帰率</th>
+        <th style="text-align:right;width:110px">平均エンゲージ時間</th>
+      </tr>
+    </thead>
+    <tbody id="pageMetricsBody"></tbody>
+  </table>
+  </div>
+  <p class="note">※ GA4の直帰率 = エンゲージメントセッション以外の割合（10秒未満 / CV無し / 1ページのみ閲覧）。UAの直帰率とは定義が異なります。<br>※ 平均エンゲージ時間 = そのページでのユーザーエンゲージメント時間 ÷ PV数</p>
+</div>
+
+</section>
+<section id="audience" aria-label="地域・訪問者" hidden>
+<!-- ── 地域別アクセス ── -->
+<div class="panel mb16">
+  <div class="panel-head"><h2>地域別アクセス（都道府県 TOP10 ／ 日本国内）</h2></div>
+  <div class="region-list" id="regionList"></div>
+</div>
+
+<!-- ── 沖縄県内 市区町村別 ── -->
+<div class="panel mb16">
+  <div class="panel-head">
+    <h2>沖縄県内アクセス（市区町村別）</h2>
+    <span style="font-size:11px;color:#94a3b8">過去180日間</span>
+  </div>
+  <div class="region-list" id="okinawaCityList"></div>
+  <p class="note">※ GoogleのIPジオロケーションに基づくため、実際の地域と多少誤差が生じる場合があります。</p>
 </div>
 
 <!-- ── 男女比 / 年齢 / デバイス / 新規vsリピーター ── -->
@@ -354,6 +432,33 @@ tr:hover td { background: #f8fafc; }
   <div class="panel">
     <div class="panel-head"><h2>新規 vs リピーター</h2></div>
     <div class="chart-wrap sm"><canvas id="nvrChart"></canvas></div>
+  </div>
+</div>
+
+</section>
+<section id="behavior" aria-label="サイト内の行動" hidden>
+<!-- ── 流入元×コンバージョン + イベント別集計 ── -->
+<div class="grid-2-equal">
+  <div class="panel">
+    <div class="panel-head"><h2>流入元別のフォーム送信</h2></div>
+    <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>
+          <th>流入元</th>
+          <th style="text-align:right">セッション</th>
+          <th style="text-align:right">CV数</th>
+          <th style="text-align:right">CVR</th>
+        </tr>
+      </thead>
+      <tbody id="sourceConvBody"></tbody>
+    </table>
+    </div>
+    <p class="note">※ コンバージョン = フォーム送信件数。CVR = CV ÷ セッション数。</p>
+  </div>
+  <div class="panel">
+    <div class="panel-head"><h2>イベント別集計（TOP15）</h2></div>
+    <div class="event-list" id="eventList"></div>
   </div>
 </div>
 
@@ -392,52 +497,9 @@ tr:hover td { background: #f8fafc; }
   </div>
 </div>
 
-<!-- ── ページ別パフォーマンス ── -->
-<div class="panel mb16">
-  <div class="panel-head"><h2>ページ別パフォーマンス（過去30日 TOP10）</h2></div>
-  <div class="table-scroll">
-  <table>
-    <thead>
-      <tr>
-        <th style="width:28px"></th>
-        <th>ページ</th>
-        <th style="text-align:right;width:60px">PV</th>
-        <th style="width:140px">エンゲージメント率</th>
-        <th style="width:120px">直帰率</th>
-        <th style="text-align:right;width:110px">平均エンゲージ時間</th>
-      </tr>
-    </thead>
-    <tbody id="pageMetricsBody"></tbody>
-  </table>
-  </div>
-  <p class="note">※ GA4の直帰率 = エンゲージメントセッション以外の割合（10秒未満 / CV無し / 1ページのみ閲覧）。UAの直帰率とは定義が異なります。<br>※ 平均エンゲージ時間 = そのページでのユーザーエンゲージメント時間 ÷ PV数</p>
-</div>
-
-<!-- ── 流入元×コンバージョン + イベント別集計 ── -->
-<div class="grid-2-equal">
-  <div class="panel">
-    <div class="panel-head"><h2>流入元 × コンバージョン</h2></div>
-    <div class="table-scroll">
-    <table>
-      <thead>
-        <tr>
-          <th>流入元</th>
-          <th style="text-align:right">セッション</th>
-          <th style="text-align:right">CV数</th>
-          <th style="text-align:right">CVR</th>
-        </tr>
-      </thead>
-      <tbody id="sourceConvBody"></tbody>
-    </table>
-    </div>
-    <p class="note">※ コンバージョン = フォーム送信件数。CVR = CV ÷ セッション数。</p>
-  </div>
-  <div class="panel">
-    <div class="panel-head"><h2>イベント別集計（TOP15）</h2></div>
-    <div class="event-list" id="eventList"></div>
-  </div>
-</div>
-
+</section>
+<section id="search" aria-label="Google検索" hidden>
+<div class="panel mb16"><label for="keyword">上位100件から検索語を絞り込む</label> <input id="keyword" type="search" placeholder="例：屋富祖、駐車場"><p id="queryNote" aria-live="polite"></p></div>
 <!-- ── Search Console 検索キーワード ── -->
 <div class="panel mb16">
   <div class="panel-head">
@@ -486,18 +548,6 @@ tr:hover td { background: #f8fafc; }
   <p class="note">※ 主要クエリ = そのページがGoogle検索で最も表示されたキーワード。順位が11位以下のページはタイトル・コンテンツ改善で1ページ目入りを狙えます。</p>
 </div>
 
-<!-- ── Core Web Vitals ── -->
-<div class="panel mb16">
-  <div class="panel-head">
-    <h2>サイト表示速度（Core Web Vitals）</h2>
-    <span id="cwvUpdated" style="font-size:11px;color:#94a3b8">計測中…（初回は1〜2分かかります）</span>
-  </div>
-  <div class="cwv-grid" id="cwvGrid">
-    <p class="no-data">PageSpeed Insights で計測中です…</p>
-  </div>
-  <p class="note">※ Google PageSpeed Insights（Lighthouse）によるラボ計測値です。スコア: 90以上=良好 / 50〜89=要改善 / 49以下=不良。結果は24時間キャッシュされます。</p>
-</div>
-
 <!-- ── オーガニックランディング ── -->
 <div class="panel mb16">
   <div class="panel-head"><h2>検索流入のランディングページ TOP10</h2></div>
@@ -510,36 +560,37 @@ tr:hover td { background: #f8fafc; }
   <p class="note">※ オーガニック検索から最初に訪れたページ一覧。</p>
 </div>
 
-<!-- ── 地域別アクセス ── -->
-<div class="panel mb16">
-  <div class="panel-head"><h2>地域別アクセス（都道府県 TOP10 ／ 日本国内）</h2></div>
-  <div class="region-list" id="regionList"></div>
-</div>
-
-<!-- ── 沖縄県内 市区町村別 ── -->
+</section>
+<section id="speed" aria-label="表示速度" hidden>
+<!-- ── Core Web Vitals ── -->
 <div class="panel mb16">
   <div class="panel-head">
-    <h2>沖縄県内アクセス（市区町村別）</h2>
-    <span style="font-size:11px;color:#94a3b8">過去180日間</span>
+    <h2>サイト表示速度（Core Web Vitals）</h2>
+    <span id="cwvUpdated" style="font-size:11px;color:#94a3b8">計測中…（初回は1〜2分かかります）</span>
   </div>
-  <div class="region-list" id="okinawaCityList"></div>
-  <p class="note">※ GoogleのIPジオロケーションに基づくため、実際の地域と多少誤差が生じる場合があります。</p>
+  <div class="cwv-grid" id="cwvGrid">
+    <p class="no-data">PageSpeed Insights で計測中です…</p>
+  </div>
+  <p class="note">※ Google PageSpeed Insights（Lighthouse）によるラボ計測値です。スコア: 90以上=良好 / 50〜89=要改善 / 49以下=不良。結果は24時間キャッシュされます。</p>
 </div>
 
+</section>
 <!-- ── Footer ── -->
 <div class="dashboard-footer">
-  <span id="footerNote">Google Analytics 4 Data API から取得した実データを表示しています（過去30日間）。</span>
+  <span id="footerNote">集計元：Google Analytics 4、Google Search Console、サイト内の行動記録、PageSpeed Insights</span>
 </div>
 
 </div><!-- /container -->
 
 <script>
 /* ===== Chart.js グローバル設定 ===== */
+if (window.Chart) {
 Chart.defaults.font.family = '-apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif';
 Chart.defaults.font.size   = 12;
 Chart.defaults.color       = '#475569';
+}
 
-const PALETTE = ['#4f46e5','#06b6d4','#10b981','#f59e0b','#ef4444','#a78bfa','#ec4899','#84cc16'];
+const PALETTE = ['#155e88','#06b6d4','#10b981','#f59e0b','#ef4444','#a78bfa','#ec4899','#84cc16'];
 const charts  = {};
 let trendCache = {};
 
@@ -572,10 +623,10 @@ function fmtDuration(sec) {
 }
 function setChange(el, change, unit, isPoint) {
   if (change === null || change === undefined || isNaN(change)) {
-    el.textContent = '前月データなし'; el.className = 'kpi-change'; return;
+    el.textContent = '比較データなし'; el.className = 'kpi-change'; return;
   }
   const up = change >= 0;
-  el.textContent = (up ? '▲ ' : '▼ ') + Math.abs(change) + (isPoint ? 'pt' : (unit || '%')) + '（前月比）';
+  el.textContent = (up ? '▲ ' : '▼ ') + Math.abs(change) + (isPoint ? 'pt' : (unit || '%')) + '（前の30日比）';
   el.className = 'kpi-change ' + (up ? 'up' : 'down');
 }
 function escapeHtml(s) {
@@ -610,9 +661,8 @@ function render(d) {
     document.getElementById('lastUpdated').textContent =
       '最終更新: ' + dt.toLocaleString('ja-JP', {year:'numeric',month:'long',day:'numeric',hour:'2-digit',minute:'2-digit'});
   }
-  if (d.stale) {
-    document.getElementById('footerNote').textContent = '※ 最新の取得に失敗したため、前回取得データを表示しています。';
-  }
+  renderHighlights(d);
+
 
   /* PV推移 (日別/週別/月別) */
   trendCache = {
@@ -620,7 +670,7 @@ function render(d) {
     weekly:  d.weekly  || {labels:[],data:[]},
     monthly: d.monthly || {labels:[],data:[]},
   };
-  drawLine('pvTrendChart', trendCache.daily.labels, trendCache.daily.data);
+  switchPeriod(document.querySelector('.tab-btn.active'));
 
   /* 流入元（ラベルを日本語に変換） */
   const srcLabels = (d.source.labels || []).map(jaChannel);
@@ -652,13 +702,13 @@ function render(d) {
 
   /* 新規vsリピーター */
   drawDonut('nvrChart', (d.new_vs_returning||{}).labels||[], (d.new_vs_returning||{}).data||[],
-    ['#4f46e5','#06b6d4'], '65%');
+    ['#155e88','#06b6d4'], '65%');
 
   /* ユーザー熱量ファネル */
   drawFunnel(d.funnel_stages || []);
 
   /* ページ別パフォーマンス */
-  drawPageMetrics(d.page_metrics || []);
+  drawPageMetrics((d.page_metrics || []).slice(0,10));
 
   /* 流入元×コンバージョン */
   drawSourceConv(d.source_conv || []);
@@ -667,7 +717,9 @@ function render(d) {
   drawEvents(d.events || []);
 
   /* Search Console キーワード */
-  drawScKeywords(d.sc_keywords || [], d.sc_error || '');
+  keywords = d.sc_keywords || [];
+  searchError = d.sc_error || '';
+  filterKeywords();
 
   /* Search Console ページ別 */
   drawScPages(d.sc_pages || []);
@@ -688,7 +740,7 @@ function render(d) {
   togglePanel('pageMetricsBody',    (d.page_metrics  || []).length > 0);
   togglePanel('sourceConvBody',     (d.source_conv   || []).length > 0);
   togglePanel('eventList',          (d.events        || []).length > 0);
-  togglePanel('scKeywordsBody',     (d.sc_keywords   || []).length > 0);
+
   togglePanel('scPagesBody',        (d.sc_pages      || []).length > 0);
   togglePanel('organicLandingBody', (d.organic_landing || []).length > 0);
   togglePanel('regionList',         (d.region        || []).length > 0);
@@ -727,12 +779,16 @@ function setDemographicStatus(chartId, statusId, available, meta) {
 }
 
 function drawLine(id, labels, data) {
+  if (!window.Chart) {
+    document.getElementById(id).hidden = true;
+    return;
+  }
   if (charts[id]) charts[id].destroy();
   charts[id] = new Chart(document.getElementById(id), {
     type: 'line',
     data: { labels, datasets: [{
       label: 'PV', data,
-      borderColor: '#4f46e5', backgroundColor: 'rgba(79,70,229,.1)',
+      borderColor: '#155e88', backgroundColor: 'rgba(21,94,136,.1)',
       fill: true, tension: 0.35, pointRadius: 2, pointHoverRadius: 5, borderWidth: 2.5,
     }]},
     options: {
@@ -747,6 +803,10 @@ function drawLine(id, labels, data) {
 }
 
 function drawDonut(id, labels, data, colors, cutout) {
+  if (!window.Chart) {
+    document.getElementById(id).hidden = true;
+    return;
+  }
   if (charts[id]) charts[id].destroy();
   if (!labels || !labels.length) {
     const ctx = document.getElementById(id);
@@ -764,10 +824,14 @@ function drawDonut(id, labels, data, colors, cutout) {
 }
 
 function drawBar(id, labels, data, color) {
+  if (!window.Chart) {
+    document.getElementById(id).hidden = true;
+    return;
+  }
   if (charts[id]) charts[id].destroy();
   charts[id] = new Chart(document.getElementById(id), {
     type: 'bar',
-    data: { labels, datasets: [{ data, backgroundColor: color || '#4f46e5', borderRadius: 5 }] },
+    data: { labels, datasets: [{ data, backgroundColor: color || '#155e88', borderRadius: 5 }] },
     options: {
       responsive: true, maintainAspectRatio: false,
       plugins: { legend: { display: false } },
@@ -862,12 +926,13 @@ function drawEvents(items) {
   el.innerHTML = '';
   if (!items.length) { el.innerHTML = '<p class="no-data">イベントデータがありません</p>'; return; }
   const max = Math.max(...items.map(e => e.count), 1);
+  const names = { page_view:'ページ閲覧', session_start:'訪問開始', first_visit:'初めての訪問', scroll:'スクロール', click:'外部リンクのクリック', form_start:'フォーム入力開始', form_submit:'フォーム送信', user_engagement:'ページの利用' };
   items.forEach(item => {
     const pct = (item.count / max * 100).toFixed(1);
     const div = document.createElement('div');
     div.className = 'event-item';
     div.innerHTML = `
-      <span class="event-name" title="${escapeHtml(item.name)}">${escapeHtml(item.name)}</span>
+      <span class="event-name" title="${escapeHtml(item.name)}">${escapeHtml(names[item.name] || item.name)}</span>
       <div class="event-bar-bg">
         <div class="event-bar-fill" style="width:${pct}%"></div>
       </div>
@@ -882,12 +947,13 @@ function drawScKeywords(keywords, errorMsg) {
   if (!tbody) return;
   tbody.innerHTML = '';
 
+  errEl.style.display = 'none';
   if (errorMsg) {
     errEl.textContent = '⚠️ Search Console取得エラー: ' + errorMsg;
     errEl.style.display = 'block';
   }
   if (!keywords || !keywords.length) {
-    tbody.innerHTML = '<tr><td colspan="6" class="no-data">検索データがありません（Search Consoleにデータが蓄積されるまでお待ちください）</td></tr>';
+    tbody.innerHTML = '<tr><td colspan="6" class="no-data">該当する検索語はありません。</td></tr>';
     return;
   }
   const maxClicks = Math.max(...keywords.map(k => k.clicks), 1);
@@ -901,7 +967,7 @@ function drawScKeywords(keywords, errorMsg) {
       <td class="num">
         <div class="inline-bar">
           <div class="inline-bar-bg">
-            <div class="inline-bar-fill" style="width:${(k.clicks/maxClicks*100).toFixed(1)}%;background:#4f46e5"></div>
+            <div class="inline-bar-fill" style="width:${(k.clicks/maxClicks*100).toFixed(1)}%;background:#155e88"></div>
           </div>
           <span style="min-width:32px;text-align:right;font-weight:600">${fmtInt(k.clicks)}</span>
         </div>
@@ -955,8 +1021,9 @@ function renderCwv(data) {
   if (!grid) return;
   const results = data.results || [];
   if (!results.length) {
-    // 計測できていない間はセクションごと非表示（計測開始後に自動表示）
-    togglePanel('cwvGrid', false);
+
+    document.getElementById('cwvUpdated').textContent = '計測できませんでした';
+    grid.textContent = '時間をおいて再度お試しください。';
     return;
   }
   togglePanel('cwvGrid', true);
@@ -1035,12 +1102,12 @@ function drawFunnel(stages) {
   if (!stages || !stages.length) {
     el.innerHTML = '<p class="no-data">ファネルデータがありません</p>'; return;
   }
-  const colors = ['#4f46e5','#6366f1','#818cf8','#a5b4fc','#10b981'];
+  const colors = ['#155e88','#6366f1','#818cf8','#a5b4fc','#10b981'];
   const maxUsers = stages[0]?.users || 1;
   let html = '';
   stages.forEach((s, i) => {
     const barW = maxUsers > 0 ? (s.users / maxUsers * 100).toFixed(1) : 0;
-    const col  = colors[i] || '#4f46e5';
+    const col  = colors[i] || '#155e88';
     html += `
       <div class="funnel-row">
         <div class="funnel-num" style="background:${col}">${s.stage}</div>
@@ -1102,33 +1169,82 @@ function drawOkinawaCities(cities, okinawaTotal) {
   });
 }
 
-function showError(msg) {
-  document.getElementById('lastUpdated').textContent = '最終更新: 取得失敗';
-  document.getElementById('footerNote').innerHTML =
-    '⚠️ データの取得に失敗しました。サービスアカウント鍵の配置・権限設定をご確認ください。<br><span style="font-size:11px">' + escapeHtml(msg || '') + '</span>';
+const reportStatus = document.getElementById('reportStatus');
+const keyword = document.getElementById('keyword');
+let keywords = [], searchError = '';
+function filterKeywords() {
+  const term = keyword.value.trim().toLowerCase();
+  const matches = keywords.filter(k => k.query.toLowerCase().includes(term));
+  drawScKeywords(matches, searchError);
+  const clicks = matches.reduce((sum,k) => sum + k.clicks, 0);
+  const views = matches.reduce((sum,k) => sum + k.impressions, 0);
+  document.getElementById('queryNote').textContent = matches.length
+    ? '下の一覧の合計　' + matches.length + '語 ／ 表示 ' + fmtInt(views) + '回 ／ クリック ' + fmtInt(clicks) + '回'
+    : '';
+}
+keyword.addEventListener('input', filterKeywords);
+
+function renderHighlights(d) {
+  const box = document.getElementById('insights');
+  box.replaceChildren();
+  const facts = [];
+  const page = d.page_metrics?.[0];
+  if (page?.pv) facts.push(['最も読まれたページ', page.title || page.path, fmtInt(page.pv) + '回閲覧']);
+  if (d.source.data[0]) facts.push(['主な流入元', jaChannel(d.source.labels[0]), fmtInt(d.source.data[0]) + '回の訪問']);
+  const city = d.okinawa_cities?.[0];
+  if (city?.count) facts.push(['沖縄県内の上位地域', city.name, fmtInt(city.count) + '人（過去180日間）']);
+  for (const [label, value, detail] of facts) {
+    const item = document.createElement('div');
+    const title = document.createElement('strong');
+    title.textContent = value;
+    item.append(label, title, detail);
+    box.append(item);
+  }
+  box.hidden = !facts.length;
+  reportStatus.textContent = [
+    d.stale ? '最新データの取得に失敗したため、前回の集計結果を表示しています。' : '',
+    window.Chart ? '' : 'グラフを読み込めませんでした。数値と一覧は確認できます。'
+  ].filter(Boolean).join(' ');
 }
 
-function forceRefresh() {
-  fetch('ga4_api.php?refresh=1')
-    .then(r => r.json())
-    .then(d => { if (d.error && !d.kpi) { showError(d.error); return; } render(d); })
-    .catch(e => showError(e.message));
-}
-
-/* ===== 初回データ取得 ===== */
-fetch('ga4_api.php')
-  .then(r => r.json())
-  .then(d => { if (d.error && !d.kpi) { showError(d.error); return; } render(d); })
-  .catch(e => showError(e.message));
-
-/* ===== Core Web Vitals 取得（PageSpeed Insights・24時間キャッシュ） ===== */
-fetch('cwv_api.php')
-  .then(r => r.json())
-  .then(d => renderCwv(d))
-  .catch(() => {
-    // 取得失敗時はセクションごと非表示（計測できるようになれば自動表示）
-    togglePanel('cwvGrid', false);
+const reportButtons = document.querySelectorAll('.reports button');
+let speedRequested = false;
+for (const button of reportButtons) {
+  button.addEventListener('click', () => {
+    for (const tab of reportButtons) {
+      tab.setAttribute('aria-pressed', String(tab === button));
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = tab !== button;
+    }
+    Object.values(charts).forEach(chart => chart.resize());
+    if (button.getAttribute('aria-controls') === 'speed' && !speedRequested) {
+      speedRequested = true;
+      fetch('cwv_api.php').then(r => r.json()).then(renderCwv).catch(() => renderCwv({}));
+    }
   });
+}
+
+async function loadReport(refresh) {
+  const button = document.querySelector('.refresh-btn');
+  button.disabled = true;
+  reportStatus.textContent = 'データを取得しています。';
+  try {
+    const response = await fetch('ga4_api.php' + (refresh ? '?refresh=1' : ''));
+    const d = await response.json();
+    if (!d.kpi) {
+      reportStatus.textContent = d.error || '集計結果を取得できませんでした。';
+      return;
+    }
+    render(d);
+  } catch (error) {
+    reportStatus.textContent = 'データを表示できませんでした。時間をおいて再度お試しください。';
+  } finally {
+    button.disabled = false;
+    const updated = document.getElementById('lastUpdated');
+    if (updated.textContent.includes('取得中')) updated.textContent = '最終更新日時は不明です';
+  }
+}
+function forceRefresh() { loadReport(true); }
+loadReport(false);
 
 /* ===== 個別熱量スコア取得 ===== */
 const TIER_META = {

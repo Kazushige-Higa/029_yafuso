@@ -37,7 +37,7 @@ $SC_SITE_URL     = $analyticsConfig['search_console_site_url'];    // Search Con
 // コンバージョン(CV)として数えるイベント名。
 // GA4管理画面のキーイベント設定に依存せず、ここで定義したイベントの
 // 発生数をCV・CVRとして集計する（GA4側でもキーイベント登録を推奨）。
-// CV = 実際の申込み導線（フォーム送信＋LINE相談クリック）。
+// 屋台村ではフォーム送信を集計する。
 // ※ contact_page_view（ページ到達のみ）はCVから除外し、送信率を正しく反映する。
 $KEY_EVENTS = ['form_submit'];
 
@@ -90,21 +90,21 @@ if (!$force && file_exists($cache_file) && (time() - filemtime($cache_file) < $C
 /* ---------- メイン処理 ---------- */
 try {
     $token    = ga4_get_access_token($GA4_KEY_FILE, $token_file);
-    $sc_token = ga4_get_access_token(
-        $GA4_KEY_FILE,
-        $GA4_CACHE_DIR . '/sc_token.json',
-        'https://www.googleapis.com/auth/webmasters.readonly'
-    );
     $data = ga4_build_dashboard($GA4_PROPERTY_ID, $token, $KEY_EVENTS, $EXCLUDE_PATH_PREFIXES);
 
     // Search Console キーワード・ページ別取得（失敗してもダッシュボードは返す）
     try {
+        $sc_token = ga4_get_access_token(
+            $GA4_KEY_FILE,
+            $GA4_CACHE_DIR . '/sc_token.json',
+            'https://www.googleapis.com/auth/webmasters.readonly'
+        );
         $data['sc_keywords'] = sc_get_keywords($SC_SITE_URL, $sc_token);
         $data['sc_pages']    = sc_get_pages($SC_SITE_URL, $sc_token);
     } catch (Exception $e) {
         $data['sc_keywords'] = $data['sc_keywords'] ?? [];
         $data['sc_pages']    = $data['sc_pages'] ?? [];
-        $data['sc_error']    = $e->getMessage();
+        $data['sc_error'] = '検索データを取得できません。サイトの登録と閲覧権限をご確認ください。';
     }
 
     // Search Console のURLに、GA4のページタイトルを付与（ぱっと見で識別しやすく）
@@ -250,7 +250,7 @@ function ga4_build_dashboard($property_id, $token, $key_events = [], $exclude_pr
     $cur  = [['startDate' => '30daysAgo', 'endDate' => 'yesterday']];
     // 年齢・性別は Google シグナル由来の同意済みユーザーのみが対象になり、
     // 少数データにはプライバシーしきい値が適用されるため、集計期間を広げる。
-    $demographics_range = [['startDate' => '364daysAgo', 'endDate' => 'yesterday']];
+    $demographics_range = [['startDate' => '365daysAgo', 'endDate' => 'yesterday']];
     $comp = [
         ['startDate' => '30daysAgo', 'endDate' => 'yesterday', 'name' => 'current'],
         ['startDate' => '60daysAgo', 'endDate' => '31daysAgo', 'name' => 'previous'],
@@ -397,7 +397,7 @@ function ga4_build_dashboard($property_id, $token, $key_events = [], $exclude_pr
         ],
         // 3: 週別PV推移(過去12週)
         [
-            'dateRanges' => [['startDate' => '83daysAgo', 'endDate' => 'yesterday']],
+            'dateRanges' => [['startDate' => '84daysAgo', 'endDate' => 'yesterday']],
             'dimensions' => [['name' => 'year'], ['name' => 'week']],
             'metrics'    => [['name' => 'screenPageViews']],
             'dimensionFilter' => $exclude_analytics_pages,
@@ -408,7 +408,7 @@ function ga4_build_dashboard($property_id, $token, $key_events = [], $exclude_pr
         ],
         // 4: 月別PV推移(過去12ヶ月)
         [
-            'dateRanges' => [['startDate' => '364daysAgo', 'endDate' => 'yesterday']],
+            'dateRanges' => [['startDate' => '365daysAgo', 'endDate' => 'yesterday']],
             'dimensions' => [['name' => 'yearMonth']],
             'metrics'    => [['name' => 'screenPageViews']],
             'dimensionFilter' => $exclude_analytics_pages,
@@ -477,7 +477,7 @@ function ga4_build_dashboard($property_id, $token, $key_events = [], $exclude_pr
     $batch5 = ['requests' => [
         // 0: 沖縄県内 市区町村別（180日間／プライバシーしきい値対策）
         [
-            'dateRanges' => [['startDate' => '179daysAgo', 'endDate' => 'yesterday']],
+            'dateRanges' => [['startDate' => '180daysAgo', 'endDate' => 'yesterday']],
             'dimensions' => [['name' => 'city']],
             'metrics'    => [['name' => 'totalUsers']],
             'dimensionFilter' => ['andGroup' => ['expressions' => [
@@ -992,7 +992,7 @@ function sc_get_keywords($site_url, $token, $days = 28)
         'startDate'  => $start_date,
         'endDate'    => $end_date,
         'dimensions' => ['query'],
-        'rowLimit'   => 20,
+        'rowLimit'   => 100,
         'type'       => 'web',
     ]);
 
