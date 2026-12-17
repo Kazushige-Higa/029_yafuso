@@ -11,7 +11,6 @@ return [
     'search_console_site_url' => 'https://yafuso-yataimura.com/',
 
     // php -r "echo password_hash('任意の強いパスワード', PASSWORD_DEFAULT), PHP_EOL;"
-    'analytics_username' => '',
     'analytics_password_hash' => '',
 
     // 必ず公開ディレクトリの外を指定してください。

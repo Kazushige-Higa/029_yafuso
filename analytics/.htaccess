@@ -1,9 +1,5 @@
 Options -Indexes
 
-<IfModule mod_setenvif.c>
-    SetEnvIf Authorization "(.+)" HTTP_AUTHORIZATION=$1
-</IfModule>
-
 <IfModule mod_authz_core.c>
     <FilesMatch "(^\.|config\.local\.php$)">
         Require all denied

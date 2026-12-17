@@ -13,7 +13,7 @@ require_once __DIR__ . '/runtime_storage.php';
 header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 
-if (session_status() !== PHP_SESSION_ACTIVE) {
+if (!defined('YAFUSO_ANALYTICS_INTERNAL') && session_status() !== PHP_SESSION_ACTIVE) {
     $is_https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')
         || strtolower((string)($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')) === 'https';
     session_start([

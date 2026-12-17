@@ -35,7 +35,7 @@ jobs:
             echo "::error::Missing or invalid analytics password hash"
             exit 1
           fi
-          printf '\nSetEnv ANALYTICS_USERNAME yafuso-admin\nSetEnv ANALYTICS_PASSWORD_HASH "%s"\n' "$ANALYTICS_PASSWORD_HASH" >> analytics/.htaccess
+          printf '\nSetEnv ANALYTICS_PASSWORD_HASH "%s"\n' "$ANALYTICS_PASSWORD_HASH" >> analytics/.htaccess
 
       - name: Deploy via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5

@@ -1,4 +1,5 @@
 <?php
+define('YAFUSO_ANALYTICS_PAGE', true);
 require __DIR__ . '/auth.php';
 header('Cache-Control: private, no-store');
 header('Pragma: no-cache');
@@ -40,10 +41,13 @@ body {
 }
 .header-logo img { height: 36px; width: auto; display: block; }
 .top-btn {
+  cursor: pointer;
   padding: 7px 18px; border-radius: 999px; background: #fff;
   color: #155e88; text-decoration: none; font-size: 13px; font-weight: 700;
   border: 2px solid #155e88; white-space: nowrap; transition: background .2s, color .2s;
 }
+.site-link { margin-left:auto; margin-right:10px; }
+@media (max-width:560px) { .site-link { display:none; } }
 .top-btn:hover { background: #155e88; color: #fff; }
 .dashboard-header h1 { font-size: 22px; font-weight: 700; margin-bottom: 6px; }
 .header-meta { display: flex; gap: 20px; flex-wrap: wrap; font-size: 13px; opacity: .9; }
@@ -296,7 +300,11 @@ tr:hover td { background: #f8fafc; }
   <a href="../" class="header-logo">
     <img src="../images/logo.webp" alt="<?= $analyticsSiteName ?>">
   </a>
-  <a href="../" class="top-btn">TOPページをみる →</a>
+  <a href="../" class="top-btn site-link">TOPページをみる →</a>
+  <form method="post">
+    <input type="hidden" name="csrf" value="<?= $csrf ?>">
+    <button type="submit" name="logout" class="top-btn">ログアウト</button>
+  </form>
 </div>
 
 <!-- ── Header ── -->
@@ -1218,17 +1226,30 @@ for (const button of reportButtons) {
     Object.values(charts).forEach(chart => chart.resize());
     if (button.getAttribute('aria-controls') === 'speed' && !speedRequested) {
       speedRequested = true;
-      fetch('cwv_api.php').then(r => r.json()).then(renderCwv).catch(() => renderCwv({}));
+      reportFetch('cwv_api.php').then(r => r.json()).then(renderCwv).catch(() => renderCwv({}));
     }
   });
 }
+
+async function reportFetch(url) {
+  const response = await fetch(url);
+  if (response.status === 401) {
+    location.replace('./');
+    throw new Error('ログインが必要です。');
+  }
+  return response;
+}
+
+window.addEventListener('pageshow', event => {
+  if (event.persisted) location.reload();
+});
 
 async function loadReport(refresh) {
   const button = document.querySelector('.refresh-btn');
   button.disabled = true;
   reportStatus.textContent = 'データを取得しています。';
   try {
-    const response = await fetch('ga4_api.php' + (refresh ? '?refresh=1' : ''));
+    const response = await reportFetch('ga4_api.php' + (refresh ? '?refresh=1' : ''));
     const d = await response.json();
     if (!d.kpi) {
       reportStatus.textContent = d.error || '集計結果を取得できませんでした。';
@@ -1309,7 +1330,7 @@ function relDays(iso) {
   return `初回 ${Math.floor(days / 365)}年前`;
 }
 
-fetch('heat_api.php')
+reportFetch('heat_api.php')
   .then(r => r.json())
   .then(h => renderHeatScore(h))
   .catch(() => {

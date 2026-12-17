@@ -54,10 +54,6 @@ return [
         getenv('SEARCH_CONSOLE_SITE_URL')
         ?: $searchConsoleSiteUrl
     )),
-    'analytics_username' => trim((string) (
-        getenv('ANALYTICS_USERNAME')
-        ?: ($local['analytics_username'] ?? '')
-    )),
     'analytics_password_hash' => trim((string) (
         getenv('ANALYTICS_PASSWORD_HASH')
         ?: ($local['analytics_password_hash'] ?? '')
